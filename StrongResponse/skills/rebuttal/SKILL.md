@@ -15,7 +15,7 @@ description: Draft and revise per-reviewer conference rebuttals with numbered qu
 
 ## 飞书文档与 TODO
 
-在飞书里写初稿或处理批注时，先读 [飞书文档模板与 GPT 提示词](references/cloud-document-collaboration.md)。原评、作者思路、证据和中文稿按原题号对应。中文确认后再同步英文。
+在飞书里写初稿或处理批注时，先读 [飞书文档模板与 GPT 提示词](references/cloud-document-collaboration.md)。严格沿用模板的栏目、换行、列表缩进、高亮、表格与 Markdown 代码块。只替换正文占位符，不改写或重排模板，不添加紫色高亮。
 
 ## 证据表
 
