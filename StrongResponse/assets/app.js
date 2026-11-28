@@ -124,10 +124,24 @@ document.addEventListener('paperbank:annotation-focus',event=>{
  if(target instanceof Element&&target.closest('[data-annotatable]'))revealTarget(target,false);
 });
 async function copyCloudDocument(documentBody) {
- const text = documentBody.innerText;
+ let text = documentBody.innerText;
+ const copy = documentBody.cloneNode(true);
+ copy.querySelectorAll('[data-template-raw]').forEach(element => element.removeAttribute('data-template-raw'));
+ const tasks = [...documentBody.querySelectorAll('.collaboration-todo input')];
+ copy.querySelectorAll('.collaboration-todo input').forEach((input, index) => {
+  const checked = tasks[index].checked;
+  const label = input.closest('label').textContent.trim();
+  text = text.replace(label, `${checked ? '☑' : '☐'} ${label}`);
+  const item = input.closest('li');
+  item.dataset.list = checked ? 'done' : 'check';
+  const content = document.createElement('div');
+  content.textContent = label;
+  item.replaceChildren(content);
+ });
+ copy.querySelectorAll('.collaboration-todo').forEach(list => { list.className = 'list-done1'; });
  try {
   await navigator.clipboard.write([new ClipboardItem({
-   'text/html': new Blob([documentBody.innerHTML], { type: 'text/html' }),
+   'text/html': new Blob([copy.innerHTML], { type: 'text/html' }),
    'text/plain': new Blob([text], { type: 'text/plain' }),
   })]);
   return '已复制';
@@ -139,7 +153,8 @@ async function copyCloudDocument(documentBody) {
 $$('.copy').forEach(b=>b.addEventListener('click',async()=>{
  try{
   if (b.hasAttribute('data-copy-code')) {
-   await navigator.clipboard.writeText(document.getElementById(b.dataset.copyCode).textContent);
+   const target = document.getElementById(b.dataset.copyCode);
+   await navigator.clipboard.writeText(target.dataset.templateRaw ?? target.textContent);
    b.textContent = '已复制';
   } else if (b.hasAttribute('data-copy-document')) {
    b.textContent = await copyCloudDocument(b.closest('.response-template').querySelector('[data-cloud-document]'));

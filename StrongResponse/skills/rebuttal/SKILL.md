@@ -54,6 +54,8 @@ description: Draft and revise per-reviewer conference rebuttals with numbered qu
 不重新编造审稿人人设，不用自己写的检查清单替代原问题。缺数据就说明缺口，补实验和改论文另由作者决定；只编辑获授权的回复文件，不编造结果、引用、真实改分或已经完成的修改。提交另按作者授权执行。
 公开协作模板每个栏目只展示一位审稿人。有几个审稿人写几个，每位沿用同一格式。审稿原话用 [复制审稿人的原话] 占位，黄色问题用 [需要补充实验的问题] 占位，作者思路、结果和出处使用相应的具体占位说明。最终回复用可直接粘贴 OpenReview 的 Markdown，批注放在代码块外。
 
+公开协作模板每栏只放必要的原话或填写提示，避免连续重复占位。网页正文显示排版后的标题、强调、表格与修订标记，OpenReview 复制内容保留原始 Markdown。TODO 用简短中文和默认未勾选的复选框。
+
 ---
 
 Da1yuqin / [StrongResponse](https://da1yuqin.github.io/StrongResponse/)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。转载请保留署名、出处及许可，改写注明改动。

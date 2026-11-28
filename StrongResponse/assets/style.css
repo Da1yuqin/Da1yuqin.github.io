@@ -169,3 +169,8 @@
 .feishu-source li[data-list="done"]>div { text-decoration:line-through; color:#8f959e; }
 .feishu-source li[data-list="check"]::before { content:"☐"; }
 .feishu-source pre { white-space:pre-wrap; }
+
+.feishu-source .collaboration-todo { list-style:none; padding-left:0; }
+.feishu-source .collaboration-todo li { margin:8px 0; }
+.collaboration-todo label { display:inline-flex; align-items:center; gap:8px; cursor:pointer; }
+.collaboration-todo input { width:16px; height:16px; margin:0; accent-color:var(--blue); cursor:pointer; }
