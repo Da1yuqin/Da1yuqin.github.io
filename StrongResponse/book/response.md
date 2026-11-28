@@ -351,124 +351,64 @@ Response 时间紧急，合理分配精力将拉开你和竞争者的差距。
 这张表供作者整理问题；正式回复按下一节的 Q&A 交付。
 
 <a id="collaboration"></a>
-## 3. 合作环节：先把回复思路和实验写清楚
+## 3. 用飞书整理回复思路
 
-先不管字数，把每一题准备怎么回复、为什么这样回复、还缺什么证据写清楚，方便合作者一起讨论。合作稿按“审稿意见 → 需补充的点 → 分版本的逐题回复”组织；思路和实验安排确认后，再压缩成限字版。
+打开模板，先把原评贴进飞书，再把自己想怎么答写在对应问题下。文档开头的 TODO 就是从看原评到核对英文的顺序。
 
-- 每位审稿人单独整理，按原问题顺序编号；一句话有多个问题就拆开。每题保留问题要点、拟回答、回复思路、已有证据和缺口，不能只列标题。
-- 回复思路要说明：审稿人担心什么，我们先回答什么，用哪项依据说明，为什么这项依据能回答这个问题。先把话说清楚，再考虑英文表达和篇幅。
-- 【铁律】不限字数的 rebuttal 中，正文和补充材料里能直接回答该题的原文、定义、设置和结果，必须全部摘进该题的证据表，并标明节号、表号或行号。按实际相关内容增行，不固定证据条数或来源类型。
-- 逐题标明“无需实验 / 需要实验及编号 / 待确认”。需补充的点统一汇总，区分新增实验、重跑、已有结果重分析和文字说明，并填写负责人、截止时间及待确认事项。
-- 同一个实验可回应多位审稿人的多道题，沿用同一个实验编号，只计一次。多个设置、模型或随机种子另列运行次数，不当成独立实验重复计数。
-- 先给出实验数量与分类，再列明细：本轮确定要做多少项、其中还剩多少项、可选多少项、待确认多少项。未确定写待定，不能按零处理；已有结果复用和仅改文字不计新增实验。
-- 合作稿可以保留中文讨论和不同版本；正式回复只保留已核实的回答。拟做实验、预期结果和待改文字分别标明，不能写成已经完成。
-
-### 先一起确定每一题怎么答
-
-先整理完整审稿意见，再逐题写出拟直接回答和推理过程。合作者在同一题下确认依据是否够用、是否需要实验、谁来补充；不要一开始就为了省字省掉解释。
-
-### 把补充任务合并成一份实验清单
-
-把所有标为需要实验的题与实验编号双向对应。每项实验写清要检验什么、固定什么、改变什么、与谁比较、看什么结果，以及什么结果支持或不支持回复。重复需求合并，新增实验、重跑和重分析分别统计。
-
-### 确认思路后再写下一版
-
-保留各题编号，记录本版改了什么、还有哪些问题要合作者决定。已有证据可直接起草；缺证据的题保留真实缺口，等实验和事实确认后再形成可提交的回复。
 
 <a id="collaboration-template-1"></a>
-### 合作初稿：不限字数（空白模板）
+### 飞书 Rebuttal 文档模板
 
-```markdown
-# [合作稿标题]
-版本：[版本]　更新：[时间]
-
-## 审稿意见
-### Reviewer [编号]
-- 原问题编号与要点：[由作者填写]
-- 评分、信心与相关讨论：[由作者填写；没有则删去]
-[按实际审稿人数和问题数重复]
-
-## 需补充的点
-- [任务编号]：[要补充什么，以及为什么需要]
-  - 类型：[新增实验 / 重跑 / 重分析 / 文字说明]
-  - 回应问题：[Reviewer 编号 + Q 编号，可列多个]
-  - 负责人：[姓名]；截止时间：[时间]；状态：[待确认 / 待做 / 进行中 / 已完成]
-  - 待合作者决定：[需要决定的具体事项；没有则写无]
-
-## 逐题回复（第 [版本] 版）
-### Response to Reviewer [编号]
-> **Q[编号]: [问题要点]**
-
-**这题在问什么**：[用普通话说明审稿人的疑虑]
-
-**准备怎么回答**：[先写一句直接回答；尚不能确定时说明需确认什么]
-
-**回复思路**：[先解释什么，再用什么证据，怎样把证据与问题连起来]
-
-**已有依据**：
-| 来源 | 原文摘录或实验数据 | 回答哪一问 |
-|---|---|---|
-| [正文节号／表号／行号] | [逐字原文，或保留单位与条件的数据] | [问题编号] |
-| [补充材料节号／表号／行号] | [逐字原文，或保留单位与条件的数据] | [问题编号] |
-
-**还缺什么**：[缺口，以及不补会影响哪一句回答；没有则写无]
-
-**实验需求**：[无需实验 / 需要实验 E[编号] / 待确认]
-
-**拟回复正文**：[先回答问题，接着放上方对应证据表，只补必要解释；未做事项用计划时态]
-
-**合作确认**：[负责人、合作者意见、需要决定的事项]
-
-**本版修改**：[改了什么，以及仍需确认什么]
-
-[同一审稿人的下一题沿用上述格式；其他审稿人另起标题]
-```
-
-这里只提供空白结构。按实际人数和问题数增删；合作讨论、负责人和版本记录留在内部，不粘入正式回复。
+<h4>［论文简称］Rebuttal</h4>
+<h4>TODO</h4>
+<ol>
+<li>贴入完整原评，按审稿人整理。保留原栏目和题号，标出审稿人认可的点和需要回答的每个问题。</li>
+<li>在问题下写自己的答复思路。先写想给的结论和已有出处，再在对应位置记下待核数据或待补实验。</li>
+<li>把原题、思路和证据给 GPT，逐项核验。确定口径后，在 Rebuttal 初稿里先写中文。已完成的结果放在原题下，待确认事项留在 TODO。</li>
+<li>确认中文后，按原题号同步英文到「最终回复」，每位审稿人各放一份。等答复齐备后补 AC letter。</li>
+<li>让 GPT 按各位审稿人的原评检查最终回复。自己核对检查意见，决定采纳哪些，再修对应段落。</li>
+</ol>
+<h4>审稿原文</h4>
+<h5>Reviewer ［ID］</h5>
+<p><strong>Strengths</strong></p>
+<blockquote><span style="background-color:rgba(183,237,177,.8);color:#182027">［粘贴审稿人认可的原话］</span></blockquote>
+<p><strong>Weaknesses / Questions</strong></p>
+<blockquote><span class="question-highlight" style="background-color:rgba(186,206,253,.8);color:#182027"><strong>W1.</strong> ［粘贴问题原话，<u>标出限定范围的词</u>］</span></blockquote>
+<p><span style="background-color:#e6d7fa;color:#182027"><strong>我的思路</strong> ［直接结论］。依据见［节、表或原始结果］。</span></p>
+<blockquote><span class="question-highlight" style="background-color:rgba(255,246,122,.8);color:#182027"><strong>W2.</strong> ［粘贴需要核验或补实验的原话］</span></blockquote>
+<p><span style="background-color:#e6d7fa;color:#182027"><strong>我的思路</strong> 先核对［比较对象、指标和数据来源］，再决定要补什么。</span></p>
+<p><strong>批注示例</strong> 这两组分母一样吗？请用原始数据复算，回在这条批注下。</p>
+<h4>最终回复</h4>
+<h5>To Reviewer ［ID］</h5>
+<p>［放入与已确认中文一致的英文回复。每位审稿人各有一个栏目。］</p>
+<h5>AC letter</h5>
+<p>［逐位回复确认后，汇总各位审稿人的核心关切、真实讨论状态和已经提供的证据。］</p>
+<h4>Rebuttal 初稿</h4>
+<div class="collaboration-draft">
+<h5>Response to Reviewer ［ID］</h5>
+<h6><span class="question-highlight" style="background-color:rgba(186,206,253,.8);color:#182027">W1. ［沿用原问题与高亮］</span></h6>
+<p>［一句话给出中文结论，再说明可核实的依据。］</p>
+<h6><span class="question-highlight" style="background-color:rgba(255,246,122,.8);color:#182027">W2. ［沿用原问题与高亮］</span></h6>
+<p>［先答已有结果支持的部分。］</p>
+<div class="organization-table-wrap"><table class="organization-table"><thead><tr><th scope="col">比较条件</th><th scope="col">结果与分母</th><th scope="col">来源</th></tr></thead><tbody><tr><td>［对照与实验设置］</td><td>［核实后的数值和单位］</td><td>［结果表或原始记录］</td></tr></tbody></table></div>
+<p><span style="background-color:rgba(255,246,122,.8);color:#182027">［待核验或待补实验］</span> ［用什么数据、比较什么、待确认的问题］。</p>
+<h6>合并问题</h6>
+<p>［原题号与原问题］放入［哪一题的哪一句］。</p>
+</div>
+<h4>Drafts</h4>
+<p>［暂存备选表述和还在核对的结果。］</p>
 
 <a id="collaboration-template-2"></a>
-### 实验盘点与分工（空白模板）
+### 怎么和 GPT 交互
 
-```markdown
-# 实验盘点
-
-## 数量总览（按去重后的实验编号统计）
-- 确定需要新增的实验：[项数]；已完成：[项数]；还需完成：[项数]
-- 可选新增实验：[项数]
-- 是否需要尚待确认：[项数 / 待定]
-- 重跑已有实验：[项数]（单列，不计新增）
-- 已有结果重分析：[项数]（单列，不计新增）
-- 仅复用结果或修改文字：[任务数]（不计实验）
-- 预计实际运行：[次数 / 待定]；估算依据：[设置与重复次数，扣除可复用运行]
-
-## 实验清单
-| 实验编号 | 回应哪些问题 | 要验证什么 | 类型与必要性 | 状态与负责人 |
-| :--- | :--- | :--- | :--- | :--- |
-| E[编号] | [Reviewer + Q，可列多个] | [具体疑虑] | [新增 / 重跑；必做 / 可选 / 待确认] | [状态；负责人；截止时间] |
-[按去重后的实验项数增删行]
-
-## 每项实验怎么做
-### E[编号]：[实验名称]
-- 目的：[这项实验要检验回复中的哪句话]
-- 输入与范围：[数据、对象、规模及适用条件]
-- 对照：[和什么比较]
-- 固定条件：[保持不变的内容]
-- 改变条件：[本实验要改变的内容]
-- 输出与评价：[得到什么，怎样判断]
-- 判断依据：[什么结果支持该回复；什么结果不支持]
-- 设置与重复：[设置数、重复次数和可复用部分；未知写待定]
-- 交付物：[结果表、分析文字或其他材料]
-- 对应问题：[Reviewer + Q，与上表保持一致]
-- 实际状态与结果位置：[待做 / 进行中 / 已完成；完成后填真实记录]
-
-## 重分析与文字任务
-- [任务编号]：[任务内容]；对应问题：[Q]；负责人：[姓名]；状态：[状态]
-
-## 需要合作者决定
-- [待确认事项、影响的问题及决定人]
-```
-
-每个“需要实验”的问题都能找到实验编号，每个实验也能回指问题。同一结果换图、换表或被多题引用不加计数；运行次数与实验项数分别报告。
+<h4>1. 对照原评，检查我漏了什么</h4>
+<blockquote>读「审稿原文」和我写在题下的思路。按审稿人和原题号标出每个问题，列出已有证据的具体位置、还缺的证据，以及同一句里被漏掉的追问。把待核事项填到 TODO。</blockquote>
+<h4>2. 核验后微调中文</h4>
+<blockquote>刷新飞书，读原批注和下面的新跟帖。先回原批注核对我问的数据、分子分母和出处。等我确认后，只改对应中文句子。我的原句、标题和加粗照留。纯修改完成后，在原线程只回「已处理」。</blockquote>
+<h4>3. 同步英文</h4>
+<blockquote>按我确认的中文逐题同步英文，每位审稿人单独写。保留编号、结论、例子、数据和证据范围。复查两版相应段落的数字和分母。</blockquote>
+<h4>4. 代入审稿人复读</h4>
+<blockquote>逐位读原评和最终回复，检查有没有漏答、首句能否给出结论，以及实验是否支持主张。说明模拟涨分意愿。如果还不愿涨分，写明最低需要补什么。把意见留在对应句子的批注中，等我确认。</blockquote>
 
 <a id="response-format"></a>
 ## 4. 逐题回复格式
@@ -728,9 +668,7 @@ StrongResponse · 原创教学模板
 
 ### Novelty：先肯定审稿人说对的具体点
 
-学习作者提供的开头：“You correctly identify conditional deployment as a major source of the gain.” 这句话点明对方抓住了哪个关键机制，并明确认可其判断。接着用一句话说明核心贡献，再给收益表。
-
-通用写法是“You correctly identify [specific mechanism] as [its supported role].” 先说清对方哪里说对了，省去泛泛的感谢、恭维和反复辩解。
+通用写法是“You correctly identify [审稿人指出的机制] as [证据支持的作用].” 先认可审稿人的具体判断，再用一句话写核心贡献，最后用表格给出证据。所有内容按自己的真实材料填写。
 
 <a id="answer-types-template-1"></a>
 ### Novelty／贡献质疑（空白模板）
@@ -751,21 +689,22 @@ ${\color{green}\mathbf{Response.}}$ You correctly identify [specific correct poi
 先具体肯定原 review 中有依据的判断，再说核心贡献。方括号填写真实材料，表格给直接对照。 不限字数时按相关内容增行，收录贡献差异、设置与结果。
 
 <a id="answer-types-template-2"></a>
-### Novelty 文风示范：作者提供的开头与数据
+### Novelty 文风示范：占位模板
 
 ```markdown
-> #### **W1. What does learning deployment conditions contribute?**
+> #### **W1. What does [core contribution] add beyond [simpler alternative]?**
 
-${\color{green}\mathbf{Response.}}$ You correctly identify conditional deployment as a major source of the gain. Our core contribution is to learn where a reusable workflow adds value over the same agent's continuation.
+${\color{green}\mathbf{Response.}}$ You correctly identify [specific correct point actually made by the reviewer] as [its supported role]. Our core contribution is [specific addition relative to Method A].
 
-| Deployment rule, Table 32 | Intervention (%) | Utility gain over bare (points) |
-|---|---:|---:|
-| Global mean gate | 100.00 | 3.35 |
-| Same candidate, regional mean gate | 76.17 | 7.15 |
-| Regional candidates, development-selected mean threshold | 77.21 | 9.58 |
+| Method | Relevant mechanism excerpt | [Key condition] | Metric A [unit, direction] | Source |
+|---|---|---|---|---|
+| Method A | “[Exact mechanism excerpt A]” | [Mock condition] | [Mock value A] | [Section / table] |
+| Method B | “[Exact mechanism excerpt B]” | [Mock condition] | [Mock value B] | [Section / table] |
+
+[One specific explanation, if the table needs it].
 ```
 
-作者授权保留的 novelty 文风示范；第一句沿用原文，表格摘自作者提供的 Table 32，1 个效用点为 0.01U。其余通用示例使用 mock。
+先具体肯定原 review 中有依据的判断，再说核心贡献。方括号填写真实材料，表格给直接对照。 不限字数时按相关内容增行，收录贡献差异、设置与结果。
 
 <a id="answer-types-template-3"></a>
 ### 5.1 定义与流程

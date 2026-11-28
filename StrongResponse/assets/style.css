@@ -126,6 +126,20 @@
 
 .site-switch{font-size:14px;line-height:1.8;margin:12px 0 16px}.response-template pre{white-space:pre-wrap;overflow-wrap:anywhere}.response-template .lesson-context{font-size:13px;color:var(--muted)}
 
+.cloud-document { margin-top: 16px; overflow-wrap: anywhere; }
+.cloud-document blockquote { margin: 8px 0; padding-left: 12px; border-left: 2px solid var(--line); }
+.collaboration-draft h6 { margin: 22px 0 8px; font-size: 1.18em; font-weight: 650; line-height: 1.45; }
+.collaboration-draft .organization-table { width: auto; }
+.collaboration-draft .organization-table th,
+.collaboration-draft .organization-table td { border: 1px solid var(--line); padding: 6px 12px; }
+.collaboration-draft .organization-table td:last-child { text-align: right; }
+.question-highlight { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.annotation-guide ul { list-style: none; margin: 8px 0 16px; padding: 0; }
+.annotation-guide li + li { margin-top: 8px; }
+.annotation-guide li p { margin: 2px 0; }
+.annotation-guide li p + p { color: var(--muted); font-size: 14px; }
+.annotation-highlight { padding: 1px 4px; }
+
 .response-preview{min-width:0;overflow-wrap:anywhere}.response-preview .organization-table-wrap{margin:16px 0}.response-preview .response-label{color:#087443}html.dark .response-preview .response-label{color:#7dd3a9}.response-source{margin:16px 0}.response-source>summary{font-size:13px;color:var(--muted);cursor:pointer}
 .iron-law{display:inline-block;vertical-align:baseline;margin-right:3px;padding:0 6px;border:1px solid #d1b467;border-radius:4px;background:#faf0cf;color:#70530b;font-size:11px;font-weight:650;line-height:1.6;white-space:nowrap}html.dark .iron-law{background:#3c321c;color:#f1d689;border-color:#9b803b}
 
