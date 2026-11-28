@@ -138,7 +138,10 @@ async function copyCloudDocument(documentBody) {
 }
 $$('.copy').forEach(b=>b.addEventListener('click',async()=>{
  try{
-  if (b.hasAttribute('data-copy-document')) {
+  if (b.hasAttribute('data-copy-code')) {
+   await navigator.clipboard.writeText(document.getElementById(b.dataset.copyCode).textContent);
+   b.textContent = '已复制';
+  } else if (b.hasAttribute('data-copy-document')) {
    b.textContent = await copyCloudDocument(b.closest('.response-template').querySelector('[data-cloud-document]'));
   } else {
    const text=b.hasAttribute('data-copy-writing-template')
