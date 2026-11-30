@@ -56,6 +56,10 @@ description: Draft and revise per-reviewer conference rebuttals with numbered qu
 
 公开协作模板每栏只放必要的原话或填写提示，避免连续重复占位。网页正文显示排版后的标题、强调、表格与修订标记，OpenReview 复制内容保留原始 Markdown。TODO 用简短中文和默认未勾选的复选框。
 
+## 反驳概要
+
+需要总览时，在逐位回复前写一份概要，模板见 [飞书文档模板](references/cloud-document-collaboration.md)。开头简短感谢，并用引号逐字引用真实认可。接着按主要回应分点，每项写已完成动作、关键结果及对应审稿人，按实际项目增删。已完成的实验、分析和改稿用完成时态，初步结果标明阶段和范围。结尾说明补充工作支持的贡献，以及哪些内容已进入修订稿、哪些只在逐位回复中报告。所有研究内容、审稿编号、引文与结果在公开模板中用具体占位符替代。
+
 ---
 
 Da1yuqin / [StrongResponse](https://da1yuqin.github.io/StrongResponse/)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。转载请保留署名、出处及许可，改写注明改动。

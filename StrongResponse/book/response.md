@@ -375,7 +375,21 @@ Response 时间紧急，合理分配精力将拉开你和竞争者的差距。
 <p><span style="background-color:rgba(255,246,122,0.8)"><strong>W2.</strong> [需要补充实验的问题]</span></p>
 <p><strong>回复思路</strong> [现有结果能回答什么]</p>
 <p><strong>批注</strong> [补什么实验、比较什么、看什么指标]</p>
-<h1 class="heading-1">最终回复</h1><h2 class="heading-2">To Reviewer [ID]</h2><p class="lesson-context">按原题号增删问题，删去不适用的段落。</p><p class="lesson-context">Revision. 句只写真实修改或明确承诺。</p><p class="lesson-context">修订正文含位置，不超过 20 个英文词。</p><pre id="collaboration-openreview-rebuttal" style="white-space:pre;"><code class="language-Markdown">Thank you for recognizing “[审稿人肯定的原话]”. We address your points below:
+<h1 class="heading-1">最终回复</h1><h2 class="heading-2">反驳概要</h2>
+<p class="lesson-context">按实际新增工作增删条目。</p>
+<p class="lesson-context">初步结果写清范围，无此项则删去。</p>
+<pre id="collaboration-openreview-overview" style="white-space:pre;"><code class="language-Markdown">We thank the reviewers for their thoughtful feedback and for recognizing [论文名称] as *“[审稿人的认可原话]”* ([审稿人编号]). We also appreciate their acknowledgement of [认可的具体优点] ([对应审稿人编号]).
+
+The feedback motivated additional experiments and analyses that clarified [主要发现或解释] in the revised manuscript.
+
+**In summary, our rebuttal includes:**
+
+- **[补充实验的主要发现] ([审稿人编号])**: To address [具体关切], we conducted [已完成的实验]. [已核实的结果及适用范围].
+- **[补充分析的主要发现] ([审稿人编号])**: We examined [需要解释的现象或替代解释]. [结果如何回应原问题].
+- **[稿件修改的要点] ([审稿人编号])**: We clarified [概念、范围或实验设置] and added [已完成的修订及位置].
+- **[初步实验的发现] ([审稿人编号])**: Initial results from [实验及评估范围] show [阶段性结果]. [目前能支持的结论].
+
+[概括补充工作支持的具体贡献]. We incorporated [已写入的分析与澄清] into the revised manuscript and shared [仅在逐位回复中报告的初步结果] in our individual responses. We sincerely thank the reviewers for their thoughtful feedback, which helped us improve our work.</code></pre><h2 class="heading-2">To Reviewer [ID]</h2><p class="lesson-context">按原题号增删问题，删去不适用的段落。</p><p class="lesson-context">Revision. 句只写真实修改或明确承诺。</p><p class="lesson-context">修订正文含位置，不超过 20 个英文词。</p><pre id="collaboration-openreview-rebuttal" style="white-space:pre;"><code class="language-Markdown">Thank you for recognizing “[审稿人肯定的原话]”. We address your points below:
 
 ---
 
