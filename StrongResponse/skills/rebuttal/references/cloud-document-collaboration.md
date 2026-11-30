@@ -37,7 +37,7 @@ The feedback motivated additional experiments and analyses that clarified [主�
 - **[稿件修改的要点] ([审稿人编号])**: We clarified [概念、范围或实验设置] and added [已完成的修订及位置].
 - **[初步实验的发现] ([审稿人编号])**: Initial results from [实验及评估范围] show [阶段性结果]. [目前能支持的结论].
 
-[概括补充工作支持的具体贡献]. We incorporated [已写入的分析与澄清] into the revised manuscript and shared [仅在逐位回复中报告的初步结果] in our individual responses. We sincerely thank the reviewers for their thoughtful feedback, which helped us improve our work.</code></pre><h2 class="heading-2">To Reviewer [ID]</h2><p class="lesson-context">按原题号增删问题，删去不适用的段落。</p><p class="lesson-context">Revision. 句只写真实修改或明确承诺。</p><p class="lesson-context">修订正文含位置，不超过 20 个英文词。</p><pre id="collaboration-openreview-rebuttal" style="white-space:pre;"><code class="language-Markdown">Thank you for recognizing “[审稿人肯定的原话]”. We address your points below:
+[概括补充工作支持的具体贡献]. We incorporated [已写入的分析与澄清] into the revised manuscript and shared [仅在逐位回复中报告的初步结果] in our individual responses. We sincerely thank the reviewers for their thoughtful feedback, which helped us improve our work.</code></pre><h2 class="heading-2">To Reviewer [ID]</h2><p class="lesson-context">按原题号增删问题，删去不适用的段落。</p><p class="lesson-context">先认可具体观点，再说据此做了什么。</p><p class="lesson-context">Revision. 句只写真实修改或明确承诺。</p><p class="lesson-context">修订正文含位置，不超过 20 个英文词。</p><pre id="collaboration-openreview-rebuttal" style="white-space:pre;"><code class="language-Markdown">Thank you for recognizing “[审稿人肯定的原话]”. We address your points below:
 
 ---
 
@@ -49,7 +49,7 @@ $\textcolor{green}{\text{Revision.}}$ We will clarify [具体改动] in sec. [X]
 
 &gt;**W2. [复制审稿人的原话]**
 
-To test [具体关切], we [已完成的实验动作]. **[定性回答]** [说明比较范围和固定条件。] The table below compares [比较对象] on [指标].
+We agree that [审稿人提出的具体观点]. Following the reviewer&#x27;s suggestion, we conducted [已完成的实验或分析] to test [具体关切]. **[定性回答]** [说明比较范围和固定条件。] The table below compares [比较对象] on [指标].
 
 | Setting | [指标及单位] | [样本数或分母] | Source |
 |---|---|---|---|
@@ -62,7 +62,7 @@ $\textcolor{green}{\text{Revision.}}$ We will add [具体改动] in sec. [X], L[
 
 ---
 
-Thank you for your constructive feedback. We welcome further questions.</code></pre><h2 class="heading-2">AC letter</h2><p class="lesson-context">按实际读者调整称呼，缺失评分则删去。</p><p class="lesson-context">只填真实记录，提交时核对私密读者。</p><pre id="collaboration-openreview-ac" style="white-space:pre;"><code class="language-Markdown">Dear Area Chairs, Senior Area Chairs, and Program Chairs,
+We sincerely thank the reviewer for their constructive feedback and for the opportunity to further strengthen the empirical evaluation and argumentation of our paper. We hope that our responses adequately address the concerns raised and would welcome further discussion of any remaining questions or concerns.</code></pre><h2 class="heading-2">AC letter</h2><p class="lesson-context">按实际读者调整称呼，缺失评分则删去。</p><p class="lesson-context">只填真实记录，提交时核对私密读者。</p><pre id="collaboration-openreview-ac" style="white-space:pre;"><code class="language-Markdown">Dear Area Chairs, Senior Area Chairs, and Program Chairs,
 
 Thank you for overseeing our submission and the review discussion. [这里概括真实讨论进展、明确认可及实际改分。]
 

@@ -60,6 +60,10 @@ description: Draft and revise per-reviewer conference rebuttals with numbered qu
 
 需要总览时，在逐位回复前写一份概要，模板见 [飞书文档模板](references/cloud-document-collaboration.md)。开头简短感谢，并用引号逐字引用真实认可。接着按主要回应分点，每项写已完成动作、关键结果及对应审稿人，按实际项目增删。已完成的实验、分析和改稿用完成时态，初步结果标明阶段和范围。结尾说明补充工作支持的贡献，以及哪些内容已进入修订稿、哪些只在逐位回复中报告。所有研究内容、审稿编号、引文与结果在公开模板中用具体占位符替代。
 
+## 认可审稿人的启发性观点
+
+审稿人指出有启发性的因素或解释时，先用 `We agree that [审稿人提出的具体观点].` 明确认可具体判断，再用 `Following the reviewer’s suggestion, we conducted [已完成的实验或分析] to test [具体关切].` 说明据此做了什么，随后给结果和证据。认可须忠于原话，动作与完成状态须有记录支持。可复用的通用结尾见协作模板中的逐位回复。
+
 ---
 
 Da1yuqin / [StrongResponse](https://da1yuqin.github.io/StrongResponse/)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。转载请保留署名、出处及许可，改写注明改动。
