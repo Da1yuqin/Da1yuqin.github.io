@@ -49,7 +49,7 @@
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="/assets/css/main.css?v=1796801463">
+<link rel="stylesheet" href="/assets/css/main.css?v=1796804697">
 
 <meta http-equiv="cleartype" content="on">
 <base target="_blank">
@@ -607,6 +607,8 @@
 
   <h2 id="section-3">一作/共一论文(17)</h2>
 
+  <h3 id="agentic--">Agentic（客服 + 电商）</h3>
+
   <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
 
 <a href="/images/shoprecbench_framework.png" class="image-popup" aria-label="查看原图：CARTBench framework：数据来源、案例选择、评价标准设计与专家标注、回复生成及评价">
@@ -653,6 +655,57 @@
     </div>
 </div>
 
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">EMNLP 2026</div>
+
+<a href="/images/SAGE_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20935'%3E%3C/svg%3E" data-src="/images/SAGE_mainfig-1600.webp" data-srcset="/images/SAGE_mainfig-480.webp 480w, /images/SAGE_mainfig-960.webp 960w, /images/SAGE_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="935" data-observe-image="" style="aspect-ratio:1600 / 935;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/SAGE_mainfig-1600.webp" alt="论文配图" width="1600" height="935" style="aspect-ratio:1600 / 935;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[EMNLP26]<a href="https://aclanthology.org/2026.findings-emnlp.1191/">SAGE: An Extensible Benchmark for Service Agent Graph-guided Evaluation</a>
+<a href="https://github.com/lingshi6565/SAGE-Bench">[Github]</a></p>
+
+      <p>Ling Shi*, <strong>Yuqin Dai</strong>*, Ziyin Wang, Wei Zhang, Ning Gao, Chaozheng Wang, Xinwei Wu, Yujie Wang, Wei He, Jinpeng Wang, Linlong Xu, Deyi Xiong</p>
+      <ul>
+        <li>提出SAGE基准，将非结构化SOP形式化为动态对话图，实现逻辑合规与路径覆盖验证。</li>
+        <li>引入对抗意图分类与扩展机制，支持低成本跨域部署及自动对话数据合成。</li>
+        <li>发现模型存在”执行鸿沟”与”共情韧性”：能识别意图但执行错误，对抗下仍礼貌。</li>
+      </ul>
+
+    </div>
+</div>
+
+  <h3 id="cv">CV</h3>
+
+  <h4 id="fmri-">脑机接口（fMRI 视觉解码）</h4>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICML 2025</div>
+
+<a href="/images/mindaligner_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201544%20562'%3E%3C/svg%3E" data-src="/images/mindaligner_mainfig-1544.webp" data-srcset="/images/mindaligner_mainfig-480.webp 480w, /images/mindaligner_mainfig-960.webp 960w, /images/mindaligner_mainfig-1544.webp 1544w" sizes="(max-width: 768px) 90vw, 400px" width="1544" height="562" data-observe-image="" style="aspect-ratio:1544 / 562;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/mindaligner_mainfig-1544.webp" alt="论文配图" width="1544" height="562" style="aspect-ratio:1544 / 562;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[ICML25]<a href="https://arxiv.org/pdf/2502.05034">MindAligner: Explicit Brain Functional Alignment for Cross-Subject Visual Decoding from Limited fMRI Data</a></p>
+
+      <p><a href="https://github.com/Da1yuqin/MindAligner"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/Da1yuqin/MindAligner?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/Da1yuqin/MindAligner"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/Da1yuqin/MindAligner?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/Da1yuqin/TCDiff">[Github]</a></p>
+
+      <p><strong>Yuqin Dai</strong>*, Zhouheng Yao*, Chunfeng Song, Qihao Zheng, Weijian Mai, Kunyu Peng, Shuai Lu, Wanli Ouyang, Jian Yang, Jiamin Wu.</p>
+      <ul>
+        <li>我们提出了MindAligner，这是第一个显式的大脑对齐框架，能够在数据有限的情况下实现跨个体的视觉解码和大脑功能分析。</li>
+        <li>我们提出了一种大脑转移矩阵，用于建立不同个体之间的细粒度功能对应关系。该矩阵通过大脑功能对齐模块进行优化，采用多层次对齐损失实现软性跨个体映射。</li>
+        <li>实验表明，MindAligner在视觉解码任务中，只有6%的模型参数被学习时，便超越了现有的最先进方法。</li>
+        <li>我们进行了跨个体的大脑功能可视化研究，发现早期视觉皮层在不同个体间活动相似，而与记忆和空间导航相关的高级视觉皮层则表现出显著的个体间差异。</li>
+      </ul>
+    </div>
+</div>
+
+  <h4 id="section-4">数字人动作生成</h4>
+
   <div class="paper-box"><div class="paper-box-image"><div><div class="badge">AAAI2025 Oral🥇</div>
 
 <a href="/images/TCDiff_mainfig.jpg" class="image-popup" aria-label="查看原图：论文配图">
@@ -675,54 +728,6 @@
         <li>提出了 Fusion Projection 插件, 该插件占用较小的计算资源, 能够有效解决舞者混淆(Dancer Ambiguity)现象</li>
       </ul>
 
-    </div>
-</div>
-
-  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">EMNLP 2026</div>
-
-<a href="/images/EviNoteRAG_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
-<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201151%20626'%3E%3C/svg%3E" data-src="/images/EviNoteRAG_mainfig-1151.webp" data-srcset="/images/EviNoteRAG_mainfig-480.webp 480w, /images/EviNoteRAG_mainfig-960.webp 960w, /images/EviNoteRAG_mainfig-1151.webp 1151w" sizes="(max-width: 768px) 90vw, 400px" width="1151" height="626" data-observe-image="" style="aspect-ratio:1151 / 626;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
-<noscript><img src="/images/EviNoteRAG_mainfig-1151.webp" alt="论文配图" width="1151" height="626" style="aspect-ratio:1151 / 626;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
-</a>
-</div></div>
-<div class="paper-box-text">
-      <p>[EMNLP26]<a href="https://aclanthology.org/2026.emnlp-main.2108/">EviNoteRAG: Enhancing RAG Models via Quality-Augmented Evidence Notes</a></p>
-
-      <p><a href="https://github.com/Da1yuqin/EviNoteRAG"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/Da1yuqin/EviNoteRAG?style=social" alt="GitHub Stars" /></a>
-<a href="https://github.com/Da1yuqin/EviNoteRAG"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/Da1yuqin/EviNoteRAG?style=social" alt="GitHub Forks" /></a>
-<a href="https://github.com/Da1yuqin/EviNoteRAG">[Github]</a>
-<a href="https://mp.weixin.qq.com/s/FOo38trc3OSEx2EXqVwyFA">[机器之心]</a></p>
-
-      <p><strong>Yuqin Dai</strong>*, Guoqing Wang*, Yuan Wang*, Zhouheng Yao, Kairan Dou, Kaichen Zhou, Zhanwei Zhang, Shuo Yang, Fei Tang, Jun Yin, Pengyu Zeng, Can Yi, Changhua Meng, Yuchen Zhou, Yongliang Shen, Shuai Lu</p>
-
-      <ul>
-        <li>我们提出 EviNote-RAG 框架，将“检索-回答”模式改为“检索-笔记-回答”，提升信息提炼和推理可靠性。</li>
-        <li>引入类人类的检索式摘要机制，生成支持性证据笔记（SENs），突出关键信息和不确定点，减少噪音、提升聚焦。</li>
-        <li>方法在多个问答基准上达到 SOTA，不仅效果显著提升，还大幅增强训练稳定性和效率，例如在 HotpotQA、Bamboogle、2Wiki 上分别提升 F1 20% (+0.093)、40% (+0.151)、91% (+0.256)。</li>
-      </ul>
-    </div>
-</div>
-
-  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">AAAI 2026</div>
-
-<a href="/images/WebFilter_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
-<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201195%20550'%3E%3C/svg%3E" data-src="/images/WebFilter_mainfig-1195.webp" data-srcset="/images/WebFilter_mainfig-480.webp 480w, /images/WebFilter_mainfig-960.webp 960w, /images/WebFilter_mainfig-1195.webp 1195w" sizes="(max-width: 768px) 90vw, 400px" width="1195" height="550" data-observe-image="" style="aspect-ratio:1195 / 550;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
-<noscript><img src="/images/WebFilter_mainfig-1195.webp" alt="论文配图" width="1195" height="550" style="aspect-ratio:1195 / 550;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
-</a>
-</div></div>
-<div class="paper-box-text">
-      <p>[AAAI26]<a href="https://arxiv.org/pdf/2508.07956">Careful Queries, Credible Results: Teaching RAG Models Advanced Web Search Tools with Reinforcement Learning</a></p>
-
-      <p><a href="https://github.com/GuoqingWang1/WebFilter"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/GuoqingWang1/WebFilter?style=social" alt="GitHub Stars" /></a>
-<a href="https://github.com/GuoqingWang1/WebFilter"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/GuoqingWang1/WebFilter?style=social" alt="GitHub Forks" /></a>
-<a href="https://github.com/GuoqingWang1/WebFilter">[Github]</a></p>
-
-      <p><strong>Yuqin Dai</strong>*, Shuo Yang*, Guoqing Wang*, Yong Deng, Zhanwei Zhang, Jun Yin, Pengyu Zeng, Zhenzhe Ying, Changhua Meng, Can Yi, Yuchen Zhou, Weiqiang Wang, Shuai Lu</p>
-      <ul>
-        <li>我们提出了 WebFilter 框架，将检索过程建模为马尔可夫决策过程，并通过强化学习训练大语言模型使用高级网页搜索操作符，从而在真实网络环境中有效过滤虚假信息。</li>
-        <li>设计了信息过滤奖励策略，结合“来源限制奖励”和“检索精度奖励”，同时优化查询行为与检索结果质量，显著提高了检索精准度与可信度。</li>
-        <li>实验表明，WebFilter 在多项问答基准上取得了最优性能，高级搜索操作符的使用率由 10% 提升至 75%，并在域内与跨域任务中均展现出强泛化能力。</li>
-      </ul>
     </div>
 </div>
 
@@ -751,105 +756,26 @@
     </div>
 </div>
 
-  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICML 2025</div>
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICASSP2024</div>
 
-<a href="/images/mindaligner_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
-<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201544%20562'%3E%3C/svg%3E" data-src="/images/mindaligner_mainfig-1544.webp" data-srcset="/images/mindaligner_mainfig-480.webp 480w, /images/mindaligner_mainfig-960.webp 960w, /images/mindaligner_mainfig-1544.webp 1544w" sizes="(max-width: 768px) 90vw, 400px" width="1544" height="562" data-observe-image="" style="aspect-ratio:1544 / 562;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
-<noscript><img src="/images/mindaligner_mainfig-1544.webp" alt="论文配图" width="1544" height="562" style="aspect-ratio:1544 / 562;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+<a href="/images/DanceControl_mainfig.jpg" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20631'%3E%3C/svg%3E" data-src="/images/DanceControl_mainfig-1600.webp" data-srcset="/images/DanceControl_mainfig-480.webp 480w, /images/DanceControl_mainfig-960.webp 960w, /images/DanceControl_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="631" data-observe-image="" style="aspect-ratio:1600 / 631;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/DanceControl_mainfig-1600.webp" alt="论文配图" width="1600" height="631" style="aspect-ratio:1600 / 631;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
 </a>
 </div></div>
 <div class="paper-box-text">
-      <p>[ICML25]<a href="https://arxiv.org/pdf/2502.05034">MindAligner: Explicit Brain Functional Alignment for Cross-Subject Visual Decoding from Limited fMRI Data</a></p>
+      <p>[ICASSP24]<a href="https://ieeexplore.ieee.org/document/10447825">EXPLORING MULTI-MODAL CONTROL IN MUSIC-DRIVEN DANCE GENERATION</a></p>
 
-      <p><a href="https://github.com/Da1yuqin/MindAligner"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/Da1yuqin/MindAligner?style=social" alt="GitHub Stars" /></a>
-<a href="https://github.com/Da1yuqin/MindAligner"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/Da1yuqin/MindAligner?style=social" alt="GitHub Forks" /></a>
-<a href="https://github.com/Da1yuqin/TCDiff">[Github]</a></p>
-
-      <p><strong>Yuqin Dai</strong>*, Zhouheng Yao*, Chunfeng Song, Qihao Zheng, Weijian Mai, Kunyu Peng, Shuai Lu, Wanli Ouyang, Jian Yang, Jiamin Wu.</p>
+      <p>Ronghui Li*, <strong>Yuqin Dai</strong>*, Yachao Zhang, Jun Li, Jian Yang, Jie Guo, Xiu Li.</p>
       <ul>
-        <li>我们提出了MindAligner，这是第一个显式的大脑对齐框架，能够在数据有限的情况下实现跨个体的视觉解码和大脑功能分析。</li>
-        <li>我们提出了一种大脑转移矩阵，用于建立不同个体之间的细粒度功能对应关系。该矩阵通过大脑功能对齐模块进行优化，采用多层次对齐损失实现软性跨个体映射。</li>
-        <li>实验表明，MindAligner在视觉解码任务中，只有6%的模型参数被学习时，便超越了现有的最先进方法。</li>
-        <li>我们进行了跨个体的大脑功能可视化研究，发现早期视觉皮层在不同个体间活动相似，而与记忆和空间导航相关的高级视觉皮层则表现出显著的个体间差异。</li>
-      </ul>
-    </div>
-</div>
-
-  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">EMNLP 2026</div>
-
-<a href="/images/SAGE_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
-<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20935'%3E%3C/svg%3E" data-src="/images/SAGE_mainfig-1600.webp" data-srcset="/images/SAGE_mainfig-480.webp 480w, /images/SAGE_mainfig-960.webp 960w, /images/SAGE_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="935" data-observe-image="" style="aspect-ratio:1600 / 935;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
-<noscript><img src="/images/SAGE_mainfig-1600.webp" alt="论文配图" width="1600" height="935" style="aspect-ratio:1600 / 935;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
-</a>
-</div></div>
-<div class="paper-box-text">
-      <p>[EMNLP26]<a href="https://aclanthology.org/2026.findings-emnlp.1191/">SAGE: An Extensible Benchmark for Service Agent Graph-guided Evaluation</a>
-<a href="https://github.com/lingshi6565/SAGE-Bench">[Github]</a></p>
-
-      <p>Ling Shi*, <strong>Yuqin Dai</strong>*, Ziyin Wang, Wei Zhang, Ning Gao, Chaozheng Wang, Xinwei Wu, Yujie Wang, Wei He, Jinpeng Wang, Linlong Xu, Deyi Xiong</p>
-      <ul>
-        <li>提出SAGE基准，将非结构化SOP形式化为动态对话图，实现逻辑合规与路径覆盖验证。</li>
-        <li>引入对抗意图分类与扩展机制，支持低成本跨域部署及自动对话数据合成。</li>
-        <li>发现模型存在”执行鸿沟”与”共情韧性”：能识别意图但执行错误，对抗下仍礼貌。</li>
+        <li>提出了第一个统一的框架，能够生成高质量的舞蹈动作，并支持多模态控制，包括同时进行流派控制、语义控制和空间控制。</li>
+        <li>模型能够进行音乐跨模态舞蹈生成(Music2Dance), 基于 VQ-GPT 架构, 能够一次生成长达 16s 的舞蹈动作, 并能通过自回归的方式对生成内容进行拓展.</li>
       </ul>
 
     </div>
 </div>
 
-  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
-
-<a href="/images/dagent.png" class="image-popup" aria-label="查看原图：论文配图">
-<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20466%20266'%3E%3C/svg%3E" data-src="/images/dagent-466.webp" data-srcset="/images/dagent-466.webp 466w" sizes="(max-width: 768px) 90vw, 400px" width="466" height="266" data-observe-image="" style="aspect-ratio:466 / 266;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
-<noscript><img src="/images/dagent-466.webp" alt="论文配图" width="466" height="266" style="aspect-ratio:466 / 266;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
-</a>
-</div></div>
-<div class="paper-box-text">
-      <p>[arXiv26][DAGENT: Optimizing Multi-Hop RAG as Executable Reasoning Workflows]</p>
-
-      <p><strong>Jingyu He</strong>*, <strong>Yuqin Dai</strong>*, Kaiwen Zhang, Hang Zhang, Shangke Lyu, Yuchen Yan, Haiwen Hong, Hong Zhao, Yao Fu, Weiming Lu, Yiquan Wu, Yongliang Shen</p>
-      <ul>
-        <li>提出 DAGENT 框架，将多跳 RAG 过程建模为可执行推理工作流，实现结构化的检索-推理路径规划。</li>
-        <li>通过工作流优化策略，显著提升多跳问答场景下的检索精度与推理质量。</li>
-        <li>在多个多跳问答基准上取得优于现有 RAG 方法的性能。</li>
-      </ul>
-
-    </div>
-</div>
-
-  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
-
-<a href="/images/RemedyRAG_mainfig.png" class="image-popup" aria-label="查看原图：Discover, Verify, and Assemble workflows for Agentic RAG">
-<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20805'%3E%3C/svg%3E" data-src="/images/RemedyRAG_mainfig-1600.webp" data-srcset="/images/RemedyRAG_mainfig-480.webp 480w, /images/RemedyRAG_mainfig-960.webp 960w, /images/RemedyRAG_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="805" data-observe-image="" style="aspect-ratio:1600 / 805;width:100%;height:auto;" alt="Discover, Verify, and Assemble workflows for Agentic RAG" loading="lazy" decoding="async" />
-<noscript><img src="/images/RemedyRAG_mainfig-1600.webp" alt="Discover, Verify, and Assemble workflows for Agentic RAG" width="1600" height="805" style="aspect-ratio:1600 / 805;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
-</a>
-</div></div>
-<div class="paper-box-text">
-      <p><strong>[arXiv26] Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG</strong></p>
-
-      <p><strong>Hua Ye</strong>*, <strong>Yuqin Dai</strong>*, Yijun Li, Yuchen Yan, Zhipiao Liu, Hongwei Yang, Yiquan Wu, Wenqi Zhang, Weiming Lu, Yongliang Shen</p>
-
-    </div>
-</div>
-
-  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
-
-<a href="/images/rehearsal-rl.png" class="image-popup" aria-label="查看原图：论文配图">
-<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20824%20696'%3E%3C/svg%3E" data-src="/images/rehearsal-rl-824.webp" data-srcset="/images/rehearsal-rl-480.webp 480w, /images/rehearsal-rl-824.webp 824w" sizes="(max-width: 768px) 90vw, 400px" width="824" height="696" data-observe-image="" style="aspect-ratio:824 / 696;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
-<noscript><img src="/images/rehearsal-rl-824.webp" alt="论文配图" width="824" height="696" style="aspect-ratio:824 / 696;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
-</a>
-</div></div>
-<div class="paper-box-text">
-      <p>[arXiv26][Have LLMs Truly Learned to Search? Rehearsal-Guided Execution for Robust Agentic RAG]</p>
-
-      <p><strong>Jinyan Chen</strong>*, <strong>Yuqin Dai</strong>*, Yijun Li, Yuchen Yan, Zhipiao Liu, Hongwei Yang, Yiquan Wu, Wenqi Zhang, Weiming Lu, Yongliang Shen</p>
-      <ul>
-        <li>提出 Rehearsal-RL 框架，通过”排练-执行”两阶段范式增强 LLM 的搜索规划能力与鲁棒性。</li>
-        <li>引入排练引导机制，让模型在正式执行检索前先进行轻量预演，减少无效搜索与推理偏差。</li>
-        <li>在多个 RAG 基准上验证了方法的有效性，显著提升 Agentic RAG 在复杂查询场景下的表现。</li>
-      </ul>
-
-    </div>
-</div>
+  <h4 id="section-5">图像生成与空间设计</h4>
 
   <div class="paper-box"><div class="paper-box-image"><div><div class="badge">CVPR 2026</div>
 
@@ -953,20 +879,106 @@
     </div>
 </div>
 
-  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICASSP2024</div>
+  <h3 id="rag">RAG</h3>
 
-<a href="/images/DanceControl_mainfig.jpg" class="image-popup" aria-label="查看原图：论文配图">
-<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20631'%3E%3C/svg%3E" data-src="/images/DanceControl_mainfig-1600.webp" data-srcset="/images/DanceControl_mainfig-480.webp 480w, /images/DanceControl_mainfig-960.webp 960w, /images/DanceControl_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="631" data-observe-image="" style="aspect-ratio:1600 / 631;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
-<noscript><img src="/images/DanceControl_mainfig-1600.webp" alt="论文配图" width="1600" height="631" style="aspect-ratio:1600 / 631;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">EMNLP 2026</div>
+
+<a href="/images/EviNoteRAG_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201151%20626'%3E%3C/svg%3E" data-src="/images/EviNoteRAG_mainfig-1151.webp" data-srcset="/images/EviNoteRAG_mainfig-480.webp 480w, /images/EviNoteRAG_mainfig-960.webp 960w, /images/EviNoteRAG_mainfig-1151.webp 1151w" sizes="(max-width: 768px) 90vw, 400px" width="1151" height="626" data-observe-image="" style="aspect-ratio:1151 / 626;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/EviNoteRAG_mainfig-1151.webp" alt="论文配图" width="1151" height="626" style="aspect-ratio:1151 / 626;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
 </a>
 </div></div>
 <div class="paper-box-text">
-      <p>[ICASSP24]<a href="https://ieeexplore.ieee.org/document/10447825">EXPLORING MULTI-MODAL CONTROL IN MUSIC-DRIVEN DANCE GENERATION</a></p>
+      <p>[EMNLP26]<a href="https://aclanthology.org/2026.emnlp-main.2108/">EviNoteRAG: Enhancing RAG Models via Quality-Augmented Evidence Notes</a></p>
 
-      <p>Ronghui Li*, <strong>Yuqin Dai</strong>*, Yachao Zhang, Jun Li, Jian Yang, Jie Guo, Xiu Li.</p>
+      <p><a href="https://github.com/Da1yuqin/EviNoteRAG"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/Da1yuqin/EviNoteRAG?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/Da1yuqin/EviNoteRAG"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/Da1yuqin/EviNoteRAG?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/Da1yuqin/EviNoteRAG">[Github]</a>
+<a href="https://mp.weixin.qq.com/s/FOo38trc3OSEx2EXqVwyFA">[机器之心]</a></p>
+
+      <p><strong>Yuqin Dai</strong>*, Guoqing Wang*, Yuan Wang*, Zhouheng Yao, Kairan Dou, Kaichen Zhou, Zhanwei Zhang, Shuo Yang, Fei Tang, Jun Yin, Pengyu Zeng, Can Yi, Changhua Meng, Yuchen Zhou, Yongliang Shen, Shuai Lu</p>
+
       <ul>
-        <li>提出了第一个统一的框架，能够生成高质量的舞蹈动作，并支持多模态控制，包括同时进行流派控制、语义控制和空间控制。</li>
-        <li>模型能够进行音乐跨模态舞蹈生成(Music2Dance), 基于 VQ-GPT 架构, 能够一次生成长达 16s 的舞蹈动作, 并能通过自回归的方式对生成内容进行拓展.</li>
+        <li>我们提出 EviNote-RAG 框架，将“检索-回答”模式改为“检索-笔记-回答”，提升信息提炼和推理可靠性。</li>
+        <li>引入类人类的检索式摘要机制，生成支持性证据笔记（SENs），突出关键信息和不确定点，减少噪音、提升聚焦。</li>
+        <li>方法在多个问答基准上达到 SOTA，不仅效果显著提升，还大幅增强训练稳定性和效率，例如在 HotpotQA、Bamboogle、2Wiki 上分别提升 F1 20% (+0.093)、40% (+0.151)、91% (+0.256)。</li>
+      </ul>
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">AAAI 2026</div>
+
+<a href="/images/WebFilter_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201195%20550'%3E%3C/svg%3E" data-src="/images/WebFilter_mainfig-1195.webp" data-srcset="/images/WebFilter_mainfig-480.webp 480w, /images/WebFilter_mainfig-960.webp 960w, /images/WebFilter_mainfig-1195.webp 1195w" sizes="(max-width: 768px) 90vw, 400px" width="1195" height="550" data-observe-image="" style="aspect-ratio:1195 / 550;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/WebFilter_mainfig-1195.webp" alt="论文配图" width="1195" height="550" style="aspect-ratio:1195 / 550;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[AAAI26]<a href="https://arxiv.org/pdf/2508.07956">Careful Queries, Credible Results: Teaching RAG Models Advanced Web Search Tools with Reinforcement Learning</a></p>
+
+      <p><a href="https://github.com/GuoqingWang1/WebFilter"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/GuoqingWang1/WebFilter?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/GuoqingWang1/WebFilter"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/GuoqingWang1/WebFilter?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/GuoqingWang1/WebFilter">[Github]</a></p>
+
+      <p><strong>Yuqin Dai</strong>*, Shuo Yang*, Guoqing Wang*, Yong Deng, Zhanwei Zhang, Jun Yin, Pengyu Zeng, Zhenzhe Ying, Changhua Meng, Can Yi, Yuchen Zhou, Weiqiang Wang, Shuai Lu</p>
+      <ul>
+        <li>我们提出了 WebFilter 框架，将检索过程建模为马尔可夫决策过程，并通过强化学习训练大语言模型使用高级网页搜索操作符，从而在真实网络环境中有效过滤虚假信息。</li>
+        <li>设计了信息过滤奖励策略，结合“来源限制奖励”和“检索精度奖励”，同时优化查询行为与检索结果质量，显著提高了检索精准度与可信度。</li>
+        <li>实验表明，WebFilter 在多项问答基准上取得了最优性能，高级搜索操作符的使用率由 10% 提升至 75%，并在域内与跨域任务中均展现出强泛化能力。</li>
+      </ul>
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
+
+<a href="/images/dagent.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20466%20266'%3E%3C/svg%3E" data-src="/images/dagent-466.webp" data-srcset="/images/dagent-466.webp 466w" sizes="(max-width: 768px) 90vw, 400px" width="466" height="266" data-observe-image="" style="aspect-ratio:466 / 266;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/dagent-466.webp" alt="论文配图" width="466" height="266" style="aspect-ratio:466 / 266;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[arXiv26][DAGENT: Optimizing Multi-Hop RAG as Executable Reasoning Workflows]</p>
+
+      <p><strong>Jingyu He</strong>*, <strong>Yuqin Dai</strong>*, Kaiwen Zhang, Hang Zhang, Shangke Lyu, Yuchen Yan, Haiwen Hong, Hong Zhao, Yao Fu, Weiming Lu, Yiquan Wu, Yongliang Shen</p>
+      <ul>
+        <li>提出 DAGENT 框架，将多跳 RAG 过程建模为可执行推理工作流，实现结构化的检索-推理路径规划。</li>
+        <li>通过工作流优化策略，显著提升多跳问答场景下的检索精度与推理质量。</li>
+        <li>在多个多跳问答基准上取得优于现有 RAG 方法的性能。</li>
+      </ul>
+
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
+
+<a href="/images/RemedyRAG_mainfig.png" class="image-popup" aria-label="查看原图：Discover, Verify, and Assemble workflows for Agentic RAG">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20805'%3E%3C/svg%3E" data-src="/images/RemedyRAG_mainfig-1600.webp" data-srcset="/images/RemedyRAG_mainfig-480.webp 480w, /images/RemedyRAG_mainfig-960.webp 960w, /images/RemedyRAG_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="805" data-observe-image="" style="aspect-ratio:1600 / 805;width:100%;height:auto;" alt="Discover, Verify, and Assemble workflows for Agentic RAG" loading="lazy" decoding="async" />
+<noscript><img src="/images/RemedyRAG_mainfig-1600.webp" alt="Discover, Verify, and Assemble workflows for Agentic RAG" width="1600" height="805" style="aspect-ratio:1600 / 805;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p><strong>[arXiv26] Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG</strong></p>
+
+      <p><strong>Hua Ye</strong>*, <strong>Yuqin Dai</strong>*, Yijun Li, Yuchen Yan, Zhipiao Liu, Hongwei Yang, Yiquan Wu, Wenqi Zhang, Weiming Lu, Yongliang Shen</p>
+
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
+
+<a href="/images/rehearsal-rl.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20824%20696'%3E%3C/svg%3E" data-src="/images/rehearsal-rl-824.webp" data-srcset="/images/rehearsal-rl-480.webp 480w, /images/rehearsal-rl-824.webp 824w" sizes="(max-width: 768px) 90vw, 400px" width="824" height="696" data-observe-image="" style="aspect-ratio:824 / 696;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/rehearsal-rl-824.webp" alt="论文配图" width="824" height="696" style="aspect-ratio:824 / 696;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[arXiv26][Have LLMs Truly Learned to Search? Rehearsal-Guided Execution for Robust Agentic RAG]</p>
+
+      <p><strong>Jinyan Chen</strong>*, <strong>Yuqin Dai</strong>*, Yijun Li, Yuchen Yan, Zhipiao Liu, Hongwei Yang, Yiquan Wu, Wenqi Zhang, Weiming Lu, Yongliang Shen</p>
+      <ul>
+        <li>提出 Rehearsal-RL 框架，通过”排练-执行”两阶段范式增强 LLM 的搜索规划能力与鲁棒性。</li>
+        <li>引入排练引导机制，让模型在正式执行检索前先进行轻量预演，减少无效搜索与推理偏差。</li>
+        <li>在多个 RAG 基准上验证了方法的有效性，显著提升 Agentic RAG 在复杂查询场景下的表现。</li>
       </ul>
 
     </div>
@@ -1215,7 +1227,7 @@
 <summary><strong>🏋️ Skills</strong></summary>
 <div>
 
-      <h2 id="section-4">英语能力</h2>
+      <h2 id="section-6">英语能力</h2>
       <ul>
         <li>
           <font color="#9bbb59">IELTS 7.0</font>
@@ -1231,7 +1243,7 @@
         </li>
       </ul>
 
-      <h2 id="section-5">社交技能</h2>
+      <h2 id="section-7">社交技能</h2>
       <p>🏓一点业余乒乓球&gt;🎤卡拉永远ok&gt;👥TRPG»🏸喜欢(站桩输出的)双打羽毛球</p>
 
     </div>
