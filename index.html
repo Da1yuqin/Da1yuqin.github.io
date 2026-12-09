@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="戴语琴的学术主页。清华大学深圳国际研究生院博士生，研究方向包括智能体推理、检索增强生成和多轮交互评测。">
+  <link rel="canonical" href="https://da1yuqin.github.io/">
+  <title>戴语琴 · Yuqin Dai</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --text: #202c2a;
+      --muted: #53625d;
+      --accent: #1c5b4d;
+      --line: #d9e1dc;
+      --panel: #eef4f0;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body {
+      margin: 0;
+      font: 1rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background: #fdfefc;
+    }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:hover { color: #133d34; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    h1, h2, h3, p { margin: 0; }
+    .wrap { width: min(100% - 3rem, 60rem); margin-inline: auto; }
+    .site-header { border-bottom: 1px solid var(--line); }
+    .site-header .wrap {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: .75rem 2rem; flex-wrap: wrap; min-height: 4.25rem; padding-block: .55rem;
+    }
+    .site-name { color: var(--text); font-weight: 700; text-decoration: none; }
+    nav, .links { display: flex; flex-wrap: wrap; gap: .35rem 1.15rem; }
+    nav a { font-size: .94rem; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    main { padding-bottom: 4rem; }
+    .intro {
+      display: grid; grid-template-columns: 1fr 10rem; align-items: center;
+      gap: 2.5rem; padding-block: 3.5rem 2.75rem;
+    }
+    .intro h1 { font-size: clamp(2rem, 5vw, 3.55rem); line-height: 1.17; letter-spacing: -.035em; }
+    .intro h1 span { display: block; margin-top: .45rem; color: var(--accent); font-size: .6em; }
+    .affiliation { margin-top: 1rem; font-weight: 650; }
+    .bio { max-width: 41rem; margin-block: .6rem 1rem; }
+    .portrait {
+      width: 100%; height: auto; aspect-ratio: 1; object-fit: cover;
+      border-radius: .65rem; border: 1px solid var(--line);
+    }
+    main > section + section { border-top: 1px solid var(--line); padding-top: 2.1rem; margin-bottom: 2.2rem; }
+    h2 { font-size: 1.5rem; margin-bottom: .65rem; }
+    h3 { font-size: 1.1rem; margin: 1.4rem 0 .35rem; }
+    .summary { color: var(--muted); }
+    .papers { list-style: none; margin: 0; padding: 0; }
+    .paper {
+      display: grid; grid-template-columns: 11rem minmax(0, 1fr);
+      align-items: baseline; column-gap: 1.1rem; row-gap: .2rem;
+      padding: .7rem 0; border-bottom: 1px solid var(--line);
+    }
+    .paper:last-child { border-bottom: 0; }
+    .venue { color: var(--accent); font-size: .88rem; font-weight: 650; }
+    .paper-title { color: var(--text); font-weight: 620; }
+    .paper-title[href]:hover { color: var(--accent); }
+    .paper-note { color: var(--muted); font-size: .92rem; }
+    .details { background: var(--panel); border-radius: .45rem; padding: .8rem 1rem; margin-top: .9rem; }
+    summary { font-weight: 650; cursor: pointer; }
+    .details .paper { padding-block: .55rem; }
+    .compact { margin: .35rem 0 0; padding-inline-start: 1.25rem; }
+    .compact li { margin-top: .35rem; }
+    .projects { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: .4rem; }
+    @media (max-width: 42rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .intro { grid-template-columns: 1fr 5.5rem; align-items: start; gap: .4rem 1rem; padding-block: 2rem 1.75rem; }
+      .intro header { display: contents; }
+      .intro h1 { align-self: center; }
+      .portrait { grid-column: 2; grid-row: 1; }
+      .affiliation, .bio, .links { grid-column: 1 / -1; }
+      .paper { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="./">戴语琴 · Yuqin Dai</a>
+      <nav aria-label="主页导航">
+        <a href="#publications">论文</a>
+        <a href="#internship">实习经历</a>
+        <a href="#projects">项目</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro" id="about-me" aria-labelledby="profile-title">
+      <header>
+        <h1 id="profile-title">戴语琴 <span lang="en">Yuqin Dai (Harper)</span></h1>
+        <p class="affiliation">清华大学深圳国际研究生院 · 博士生</p>
+        <p class="bio">我的研究关注大语言模型智能体，主要方向包括智能体推理、检索增强生成（RAG）、多轮服务对话和购物推荐评测。我也参与数字人动作生成、脑信号视觉解码和空间规划研究。</p>
+        <div class="links">
+          <a href="mailto:daiyq25@mails.tsinghua.edu.cn">邮箱</a>
+          <a href="https://scholar.google.com/citations?user=lTE-iwYAAAAJ">Google Scholar</a>
+          <a href="https://github.com/Da1yuqin">GitHub</a>
+          <a href="https://orcid.org/0009-0003-3460-6844">ORCID</a>
+        </div>
+      </header>
+      <img class="portrait" src="homepage-portrait.jpg" width="384" height="384" alt="戴语琴">
+    </section>
+
+    <section id="publications" aria-labelledby="publications-title">
+      <span id="-publications"></span>
+      <h2 id="publications-title">论文</h2>
+      <p class="summary">已发表或接收的一作及共同一作论文共 11 篇，其中 <strong>CCF-A 5 篇</strong>，<strong>EMNLP 2 篇</strong>（主会 1 篇，Findings 1 篇）。论文分级采用<a href="https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml">中国计算机学会（CCF）目录</a>的统计口径。</p>
+
+      <h3>已发表与已接收</h3>
+      <ul class="papers">
+        <li class="paper">
+          <span class="venue">AAAI 2027 · 已接收</span>
+          <span class="paper-title" lang="en">Empowering a Self-Evolving LLM for Urban Land-Use Planning without Expert Supervision</span>
+        </li>
+        <li class="paper">
+          <span class="venue">EMNLP 2026</span>
+          <a class="paper-title" href="https://aclanthology.org/2026.emnlp-main.2108/" lang="en">EviNoteRAG: Enhancing RAG Models via Quality-Augmented Evidence Notes</a>
+        </li>
+        <li class="paper">
+          <span class="venue">EMNLP 2026 Findings</span>
+          <a class="paper-title" href="https://aclanthology.org/2026.findings-emnlp.1191/" lang="en">SAGE: An Extensible Benchmark for Service Agent Graph-guided Evaluation</a>
+        </li>
+        <li class="paper">
+          <span class="venue">ACL 2026 Findings</span>
+          <a class="paper-title" href="https://aclanthology.org/2026.findings-acl.180/" lang="en">SEAD: Self-Evolving Agent for Multi-Turn Service Dialogue</a>
+        </li>
+        <li class="paper">
+          <span class="venue">CVPR 2026 Findings</span>
+          <a class="paper-title" href="https://openaccess.thecvf.com/content/CVPR2026F/papers/Zeng_GreenPlanner_Practical_Floorplan_Layout_Generation_via_an_Energy-Aware_and_Function-Feasible_CVPRF_2026_paper.pdf" lang="en">GreenPlanner: Practical Floorplan Layout Generation via an Energy-Aware and Function-Feasible Generative Framework</a>
+        </li>
+        <li class="paper">
+          <span class="venue">AAAI 2026</span>
+          <a class="paper-title" href="https://ojs.aaai.org/index.php/AAAI/article/view/40299" lang="en">Careful Queries, Credible Results: Teaching RAG Models Advanced Web Search Tools with Reinforcement Learning</a>
+        </li>
+        <li class="paper">
+          <span class="venue">IJCV 2026</span>
+          <a class="paper-title" href="https://link.springer.com/article/10.1007/s11263-025-02611-3" lang="en">TCDiff++: An End-to-End Trajectory-Controllable Diffusion Model for Harmonious Music-Driven Group Choreography</a>
+        </li>
+        <li class="paper">
+          <span class="venue">ICML 2025</span>
+          <a class="paper-title" href="https://proceedings.mlr.press/v267/dai25m.html" lang="en">MindAligner: Explicit Brain Functional Alignment for Cross-Subject Visual Decoding from Limited fMRI Data</a>
+        </li>
+        <li class="paper">
+          <span class="venue">AAAI 2025 · Oral</span>
+          <a class="paper-title" href="https://ojs.aaai.org/index.php/AAAI/article/view/32268" lang="en">Harmonious Music-driven Group Choreography with Trajectory-Controllable Diffusion</a>
+        </li>
+        <li class="paper">
+          <span class="venue">ICASSP 2024 · Oral</span>
+          <a class="paper-title" href="https://ieeexplore.ieee.org/document/10446237" lang="en">Text2Avatar: Text to 3D Human Avatar Generation with Codebook-Driven Body Controllable Attribute</a>
+        </li>
+        <li class="paper">
+          <span class="venue">ICASSP 2024</span>
+          <a class="paper-title" href="https://ieeexplore.ieee.org/document/10447825" lang="en">Exploring Multi-Modal Control in Music-Driven Dance Generation</a>
+        </li>
+      </ul>
+
+      <h3>公开预印本</h3>
+      <ul class="papers">
+        <li class="paper">
+          <span class="venue">arXiv 2026</span>
+          <div>
+            <a class="paper-title" href="https://arxiv.org/abs/2611.05862" lang="en">CARTBench: Rubric-Based Evaluation of Shopping Advice for Complex and Ambiguous Requests with Timelines</a>
+            <p class="paper-note">面向复杂和模糊的多轮购物需求，基于真实商品证据与 1,328 条专家标注标准评估推荐质量。<a href="https://github.com/Da1yuqin/CARTBench">代码和数据</a></p>
+          </div>
+        </li>
+        <li class="paper">
+          <span class="venue">arXiv 2026</span>
+          <a class="paper-title" href="https://arxiv.org/abs/2607.23491" lang="en">PlanCraft: Sketch, Refine, and Furnish for Architect-Inspired Progressive 3D Residential Scene Generation</a>
+        </li>
+      </ul>
+
+      <details class="details">
+        <summary>技术报告与合作论文</summary>
+        <ul class="papers">
+          <li class="paper"><span class="venue">技术报告 · 2026</span><a class="paper-title" href="https://arxiv.org/abs/2606.06260" lang="en">OneReason: A System Report on Reasoning-Enhanced LLM for Recommendation</a></li>
+          <li class="paper"><span class="venue">技术报告 · 2025</span><a class="paper-title" href="https://arxiv.org/abs/2508.12800" lang="en">Atom-Searcher: Enhancing Agentic Deep Research via Fine-Grained Atomic Thought Reward</a></li>
+          <li class="paper"><span class="venue">ICML 2026</span><a class="paper-title" href="https://arxiv.org/abs/2602.22697" lang="en">Reinforcing Real-world Service Agents: Balancing Utility and Cost in Task-oriented Dialogue</a></li>
+          <li class="paper"><span class="venue">NeurIPS 2026</span><a class="paper-title" href="https://arxiv.org/abs/2605.22240" lang="en">Unlocking Proactivity in Task-Oriented Dialogue</a></li>
+          <li class="paper"><span class="venue">ACM MM 2025</span><a class="paper-title" href="https://arxiv.org/abs/2506.12538" lang="en">RealFactBench: A Benchmark for Evaluating Large Language Models in Real-World Fact-Checking</a></li>
+          <li class="paper"><span class="venue">ACL 2025 · Oral</span><a class="paper-title" href="https://aclanthology.org/2025.acl-long.331/" lang="en">FloorPlan-LLaMa: Aligning Architects’ Feedback and Domain Knowledge in Architectural Floor Plan Generation</a></li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="internship" aria-labelledby="internship-title">
+      <span id="-internship"></span>
+      <h2 id="internship-title">实习经历</h2>
+      <ul class="compact">
+        <li><strong>小红书</strong> · Red Star 人才计划，多轮购物推荐评测</li>
+        <li><strong>字节跳动</strong> · 校企合作，电商智能体工作流</li>
+        <li><strong>快手</strong> · K-Star 人才计划，推荐推理模型</li>
+        <li><strong>美团</strong> · 北斗人才计划，服务对话智能体</li>
+        <li><strong>蚂蚁集团</strong> · 智能体检索与推理</li>
+      </ul>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">项目</h2>
+      <div class="projects">
+        <a href="https://github.com/Da1yuqin/CARTBench">CARTBench</a>
+        <a href="https://github.com/Da1yuqin/SEAD">SEAD</a>
+        <a href="https://github.com/Da1yuqin/EviNoteRAG">EviNoteRAG</a>
+        <a href="https://github.com/Da1yuqin/TCDiff">TCDiff</a>
+        <a href="https://github.com/Da1yuqin/PaperBank">PaperBank</a>
+        <a href="https://github.com/Da1yuqin/StrongResponse">StrongResponse</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
