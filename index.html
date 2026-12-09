@@ -1,219 +1,1498 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="戴语琴的学术主页。清华大学深圳国际研究生院博士生，研究方向包括智能体推理、检索增强生成和多轮交互评测。">
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+
+<!-- begin SEO -->
+
+
+
+
+
+<title>Dai Yuqin(戴语琴, Quinn) - Homepage</title>
+
+
+
+
+
+
+
+<meta property="og:locale" content="en">
+<meta property="og:site_name" content="Dai Yuqin(戴语琴, Quinn)">
+<meta property="og:title" content="Dai Yuqin(戴语琴, Quinn)">
+
+
   <link rel="canonical" href="https://da1yuqin.github.io/">
-  <title>戴语琴 · Yuqin Dai</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --text: #202c2a;
-      --muted: #53625d;
-      --accent: #1c5b4d;
-      --line: #d9e1dc;
-      --panel: #eef4f0;
+  <meta property="og:url" content="https://da1yuqin.github.io/">
+
+
+
+  <meta property="og:description" content="清华大学">
+
+
+
+
+
+
+
+
+
+<!-- end SEO -->
+
+
+<meta name="HandheldFriendly" content="True">
+<meta name="MobileOptimized" content="320">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css?v=1796801463">
+
+<meta http-equiv="cleartype" content="on">
+<base target="_blank">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+<link rel="manifest" href="/images/site.webmanifest">
+
+<meta name="msapplication-TileColor" content="#000000">
+<meta name="msapplication-TileImage" content="/images/mstile-144x144.png?v=M44lzPylqQ">
+<meta name="msapplication-config" content="/images/browserconfig.xml?v=M44lzPylqQ">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="/assets/css/academicons.css"/>
+
+<script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+      processEscapes: true
     }
-    * { box-sizing: border-box; }
-    html { scroll-padding-top: 1rem; }
-    body {
-      margin: 0;
-      font: 1rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-      color: var(--text);
-      background: #fdfefc;
-    }
-    a { color: var(--accent); text-underline-offset: .18em; }
-    a:hover { color: #133d34; }
-    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-    h1, h2, h3, p { margin: 0; }
-    .wrap { width: min(100% - 3rem, 60rem); margin-inline: auto; }
-    .site-header { border-bottom: 1px solid var(--line); }
-    .site-header .wrap {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: .75rem 2rem; flex-wrap: wrap; min-height: 4.25rem; padding-block: .55rem;
-    }
-    .site-name { color: var(--text); font-weight: 700; text-decoration: none; }
-    nav, .links { display: flex; flex-wrap: wrap; gap: .35rem 1.15rem; }
-    nav a { font-size: .94rem; text-decoration: none; }
-    nav a:hover { text-decoration: underline; }
-    main { padding-bottom: 4rem; }
-    .intro {
-      display: grid; grid-template-columns: 1fr 10rem; align-items: center;
-      gap: 2.5rem; padding-block: 3.5rem 2.75rem;
-    }
-    .intro h1 { font-size: clamp(2rem, 5vw, 3.55rem); line-height: 1.17; letter-spacing: -.035em; }
-    .intro h1 span { display: block; margin-top: .45rem; color: var(--accent); font-size: .6em; }
-    .affiliation { margin-top: 1rem; font-weight: 650; }
-    .bio { max-width: 41rem; margin-block: .6rem 1rem; }
-    .portrait {
-      width: 100%; height: auto; aspect-ratio: 1; object-fit: cover;
-      border-radius: .65rem; border: 1px solid var(--line);
-    }
-    main > section + section { border-top: 1px solid var(--line); padding-top: 2.1rem; margin-bottom: 2.2rem; }
-    h2 { font-size: 1.5rem; margin-bottom: .65rem; }
-    h3 { font-size: 1.1rem; margin: 1.4rem 0 .35rem; }
-    .summary { color: var(--muted); }
-    .papers { list-style: none; margin: 0; padding: 0; }
-    .paper {
-      display: grid; grid-template-columns: 11rem minmax(0, 1fr);
-      align-items: baseline; column-gap: 1.1rem; row-gap: .2rem;
-      padding: .7rem 0; border-bottom: 1px solid var(--line);
-    }
-    .paper:last-child { border-bottom: 0; }
-    .venue { color: var(--accent); font-size: .88rem; font-weight: 650; }
-    .paper-title { color: var(--text); font-weight: 620; }
-    .paper-title[href]:hover { color: var(--accent); }
-    .paper-note { color: var(--muted); font-size: .92rem; }
-    .details { background: var(--panel); border-radius: .45rem; padding: .8rem 1rem; margin-top: .9rem; }
-    summary { font-weight: 650; cursor: pointer; }
-    .details .paper { padding-block: .55rem; }
-    .compact { margin: .35rem 0 0; padding-inline-start: 1.25rem; }
-    .compact li { margin-top: .35rem; }
-    .projects { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: .4rem; }
-    @media (max-width: 42rem) {
-      .wrap { width: calc(100% - 2rem); }
-      .intro { grid-template-columns: 1fr 5.5rem; align-items: start; gap: .4rem 1rem; padding-block: 2rem 1.75rem; }
-      .intro header { display: contents; }
-      .intro h1 { align-self: center; }
-      .portrait { grid-column: 2; grid-row: 1; }
-      .affiliation, .bio, .links { grid-column: 1 / -1; }
-      .paper { grid-template-columns: 1fr; }
-    }
-  </style>
-</head>
-<body>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="site-name" href="./">戴语琴 · Yuqin Dai</a>
-      <nav aria-label="主页导航">
-        <a href="#publications">论文</a>
-        <a href="#internship">实习经历</a>
-        <a href="#projects">项目</a>
+  });
+</script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
+
+<!-- end custom head snippets -->
+
+  </head>
+
+  <body>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+    <div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <button><div class="navicon"></div></button>
+        <ul class="visible-links">
+          
+          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me" target="_self">Homepage</a></li>
+          
+          
+            
+            
+            
+            <li class="masthead__menu-item"><a href="#about-me" target="_self">About Me</a></li>
+            
+          
+            
+            
+            
+            <li class="masthead__menu-item"><a href="/blog/" target="_self">Blog</a></li>
+            
+          
+            
+            
+            
+            <li class="masthead__menu-item"><a href="#internship" target="_self">Internship</a></li>
+            
+          
+            
+            
+            
+            <li class="masthead__menu-item"><a href="#news" target="_self">News</a></li>
+            
+          
+            
+            
+            
+            <li class="masthead__menu-item"><a href="#publications" target="_self">Publications</a></li>
+            
+          
+            
+            
+            
+            <li class="masthead__menu-item"><a href="#professional-services" target="_self">Professional Services</a></li>
+            
+          
+            
+            
+            
+            <li class="masthead__menu-item"><a href="#-skills" target="_self">Skills</a></li>
+            
+          
+        </ul>
+        <ul class="hidden-links hidden"></ul>
       </nav>
     </div>
-  </header>
+    
+  </div>
+</div>
 
-  <main class="wrap">
-    <section class="intro" id="about-me" aria-labelledby="profile-title">
-      <header>
-        <h1 id="profile-title">戴语琴 <span lang="en">Yuqin Dai (Harper)</span></h1>
-        <p class="affiliation">清华大学深圳国际研究生院 · 博士生</p>
-        <p class="bio">我的研究关注大语言模型智能体，主要方向包括智能体推理、检索增强生成（RAG）、多轮服务对话和购物推荐评测。我也参与数字人动作生成、脑信号视觉解码和空间规划研究。</p>
-        <div class="links">
-          <a href="mailto:daiyq25@mails.tsinghua.edu.cn">邮箱</a>
-          <a href="https://scholar.google.com/citations?user=lTE-iwYAAAAJ">Google Scholar</a>
-          <a href="https://github.com/Da1yuqin">GitHub</a>
-          <a href="https://orcid.org/0009-0003-3460-6844">ORCID</a>
+
+    <div id="main" role="main">
+      
+  <div class="sidebar sticky">
+  
+
+<div itemscope itemtype="http://schema.org/Person" class="profile_box">
+
+  <div class="author__avatar">
+    
+    
+    
+    
+    
+
+
+<img src="/images/1_512x512-512.webp" srcset="/images/1_512x512-160.webp 160w, /images/1_512x512-320.webp 320w, /images/1_512x512-512.webp 512w" sizes="140px" width="512" height="512" class="author__avatar" style="aspect-ratio:512 / 512;height:auto;" fetchpriority="high" alt="戴语琴 Quinn" loading="eager" decoding="async" />
+
+
+
+  </div>
+
+  <div class="author__content">
+    <h3 class="author__name">戴语琴 Quinn</h3>
+    <p class="author__bio">清华大学<br>深圳国际研究生院</p>
+    
+      <p class="author__status"><span class="author__status-dot" aria-hidden="true"></span>求职中</p>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
+    <ul class="author__urls social-icons">
+      
+        <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> 广州 深圳</li>
+      
+      
+      
+      
+        <li><a href="mailto:daiyq25@mails.tsinghua.edu.cn"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
+      
+      
+       
+      
+      
+      
+      
+      
+        <li><a href="https://dblp.org/pid/244/9818.html"><i class="ai ai-dblp ai-fw" aria-hidden="true"></i> DBLP</a></li>
+      
+      
+      
+      
+      
+      
+        <li><a href="https://github.com/Da1yuqin"><i class="fab fa-fw fa-github" aria-hidden="true"></i> Github</a></li>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+        <li><a href="https://scholar.google.com/citations?user=lTE-iwYAAAAJ&hl=zh-CN"><i class="fas fa-fw fa-graduation-cap"></i> Google Scholar</a></li>
+      
+      
+      
+        <li><a href="https://orcid.org/0009-0003-3460-6844"><i class="ai ai-orcid-square ai-fw"></i> ORCID</a></li>
+      
+      
+      
+    </ul>
+      <div class="author__urls_sm">
+      
+      
+        <a href="mailto:daiyq25@mails.tsinghua.edu.cn"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
+      
+      
+       
+      
+      
+      
+      
+      
+        <a href="https://dblp.org/pid/244/9818.html"><i class="ai ai-dblp ai-fw" aria-hidden="true"></i></a>
+      
+      
+      
+      
+      
+      
+        <a href="https://github.com/Da1yuqin"><i class="fab fa-fw fa-github" aria-hidden="true"></i></a>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+        <a href="https://scholar.google.com/citations?user=lTE-iwYAAAAJ&hl=zh-CN"><i class="fas fa-fw fa-graduation-cap"></i></a>
+      
+      
+      
+        <a href="https://orcid.org/0009-0003-3460-6844"><i class="ai ai-orcid-square ai-fw"></i></a>
+      
+      
+      
+    </div>
+  </div>
+</div>
+
+  
+  </div>
+
+    
+      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+        <meta itemprop="headline" content="">
+        <div class="page__inner-wrap">
+          <section class="page__content" itemprop="text">
+            <div class="day-article-body">
+  <p><span class="anchor" id="about-me"></span>
+目前我是清华大学的博2学生（预计28年毕业，三年毕业）。截至 2026.12，我累计参与 <strong>17 篇一作/共一论文工作</strong>，其中 <strong>11 篇已发表或已接收</strong>（按会刊归类，CCF-A 7 篇、EMNLP 2 篇），其余 6 篇为预印本或在投工作；另参与 <strong>2 篇技术报告</strong>。</p>
+
+  <p>我拥有 <strong>5 家大厂的实习经历</strong>（小红书、字节跳动、快手、美团、蚂蚁集团），入选 <strong>3 个人才计划</strong>（小红书 Red star、快手 K-Star、美团北斗）。此前申博阶段，我曾在 <strong>上海 AI Lab、NJU、清华 SIGS</strong> 开展 3 段科研实习或科研助理（RA）工作，并与光明实验室开展论文合作。</p>
+
+  <p>2025年3月，我正式进入 LLM 领域，并很快在工业界发表了多篇论文、展开了有效实践，具备较快的学习加速度。我的跨领域研究经历使我形成了从多模态生成到智能体推理的连续研究视角。此外，我曾在北京、上海、杭州、深圳、苏州、南京等多个城市生活工作，对每座城市都有深刻的体验与感受。</p>
+
+  <p>我的研究经历涵盖工业界实习与高校、科研机构合作，研究方向包括智能体推理、检索增强生成、数字人动作生成、三维渲染、脑机接口等。</p>
+
+  <p><strong>我的研究方向包括但不限于</strong>:</p>
+
+  <p><strong>🤖 LLM 方向</strong></p>
+  <ul>
+    <li>🔍 Agentic RAG &amp; 多跳推理（蚂蚁 + 美团实习产出）</li>
+    <li>🎯 LLM 推理与 RL 训练: WebFilter (AAAI26), EviNote-RAG, DAGENT, Rehearsal-RL, OneReason Tech Report</li>
+    <li>🛒 LLM4RAG（快手实习产出）</li>
+    <li>📊 对话 Agent 评测 (SAGE Benchmark): 美团实习产出</li>
+    <li>🛍️ 多轮购物推荐 Agent 评测 (CARTBench): 小红书实习工作</li>
+  </ul>
+
+  <details>
+<summary><strong>👁️ CV 方向（点击展开）</strong></summary>
+<div>
+
+      <ul>
+        <li>🕺 数字人动作生成 (Motion Generation): ICASSP24，AAAI25 👑Oral，IJCV25</li>
+        <li>🎨 三维渲染 (3D Rendering): ICASSP24 👑Oral</li>
+        <li>🧠 脑机接口交叉研究 (AI4Neuro): ICML25</li>
+      </ul>
+
+    </div>
+</details>
+
+  <p>我做过很多有意思的方向，学习能力很快，最后我发现学的东西实在太杂了，机缘巧合拿我当时在做的群舞模型做了一个这样的 vcr：</p>
+
+  <p><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20400%20225'%3E%3C/svg%3E" data-src="/images/30001-0150.gif" width="400" height="225" data-observe-image="" style="aspect-ratio:400 / 225;max-width:100%;height:auto;" alt="群舞动作生成演示" loading="lazy" decoding="async" /></p>
+  <noscript><img src="/images/30001-0150.gif" alt="群舞动作生成演示" width="400" height="225" style="aspect-ratio:400 / 225;max-width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+
+  <p>如果您看到了这个网页，只能说明一件事：我正在找工作（Waiting to be hired 😭！）。毕竟我是一个非常有边界感的人🥺，宣传自己只能是生活所迫了，我的联系方式： daiyq25 [at] mails.tsinghua.edu.cn</p>
+
+  <p><span class="anchor" id="-gzsx"></span></p>
+
+  <p><span class="anchor" id="-internship"></span></p>
+
+  <h1 id="internship">👨‍👩‍👧‍👦 Internship</h1>
+
+  <details open="">
+<summary style="font-size:1.1em; font-weight:bold; cursor:pointer; padding:8px 0;">
+🏢 企业实习 (Industry)
+</summary>
+<div>
+
+      <div class="paper-box internship-box"><div class="paper-box-image"><div>
+
+
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20180'%3E%3C/svg%3E" data-src="/images/logo_xiaohongshu-180.webp" data-srcset="/images/logo_xiaohongshu-180.webp 180w" sizes="200px" width="180" height="180" data-observe-image="" style="aspect-ratio:180 / 180;" alt="小红书" loading="lazy" decoding="async" />
+<noscript><img src="/images/logo_xiaohongshu-180.webp" alt="小红书" width="180" height="180" style="aspect-ratio:180 / 180;" loading="lazy" decoding="async" /></noscript>
+
+</div></div>
+<div class="paper-box-text">
+          <p><strong>小红书 Xiaohongshu · 电商搜索部门</strong>   <em>2026.08 - 至今</em></p>
+
+          <p><strong>🏅 Red star 人才计划 · 购物推荐 Agent 评测</strong></p>
+
+          <p>📊 工作: <strong>CARTBench 多轮购物推荐评测基准</strong></p>
+
+          <ul>
+            <li>围绕真实购物需求构建 CARTBench，将多轮对话与商品网页证据配对，覆盖复杂约束、需求变化与信息不明确等场景；当前基准包含 17 个零售领域的 169 个案例和 1,328 条逐项评价标准。</li>
+            <li>设计面向具体案例的评价标准（rubrics），分别评估基础能力、额外决策帮助与安全性，检查当前需求、事实依据和推荐方案的可行性，允许有证据支持的不同推荐答案。</li>
+            <li>构建数据标注与结果审核网页，串联推荐生成、模型逐项判分和人工复核；对 10 个商业 API 与开源模型开展评测，分析无依据的商品描述、缺乏支持的适用性推断，以及过早替用户确定尚不明确的需求等共性问题。</li>
+          </ul>
         </div>
-      </header>
-      <img class="portrait" src="homepage-portrait.jpg" width="384" height="384" alt="戴语琴">
-    </section>
+</div>
 
-    <section id="publications" aria-labelledby="publications-title">
-      <span id="-publications"></span>
-      <h2 id="publications-title">论文</h2>
-      <p class="summary">已发表或接收的一作及共同一作论文共 11 篇。按会议和期刊归类，<strong>CCF-A 会议及期刊 7 篇</strong>，<strong>EMNLP 2 篇</strong>。</p>
+      <div class="paper-box internship-box"><div class="paper-box-image"><div>
 
-      <h3>已发表与已接收</h3>
-      <ul class="papers">
-        <li class="paper">
-          <span class="venue">AAAI 2027 · 已接收</span>
-          <span class="paper-title" lang="en">Empowering a Self-Evolving LLM for Urban Land-Use Planning without Expert Supervision</span>
-        </li>
-        <li class="paper">
-          <span class="venue">EMNLP 2026</span>
-          <a class="paper-title" href="https://aclanthology.org/2026.emnlp-main.2108/" lang="en">EviNoteRAG: Enhancing RAG Models via Quality-Augmented Evidence Notes</a>
-        </li>
-        <li class="paper">
-          <span class="venue">EMNLP 2026</span>
-          <a class="paper-title" href="https://aclanthology.org/2026.findings-emnlp.1191/" lang="en">SAGE: An Extensible Benchmark for Service Agent Graph-guided Evaluation</a>
-        </li>
-        <li class="paper">
-          <span class="venue">ACL 2026</span>
-          <a class="paper-title" href="https://aclanthology.org/2026.findings-acl.180/" lang="en">SEAD: Self-Evolving Agent for Multi-Turn Service Dialogue</a>
-        </li>
-        <li class="paper">
-          <span class="venue">CVPR 2026</span>
-          <a class="paper-title" href="https://openaccess.thecvf.com/content/CVPR2026F/papers/Zeng_GreenPlanner_Practical_Floorplan_Layout_Generation_via_an_Energy-Aware_and_Function-Feasible_CVPRF_2026_paper.pdf" lang="en">GreenPlanner: Practical Floorplan Layout Generation via an Energy-Aware and Function-Feasible Generative Framework</a>
-        </li>
-        <li class="paper">
-          <span class="venue">AAAI 2026</span>
-          <a class="paper-title" href="https://ojs.aaai.org/index.php/AAAI/article/view/40299" lang="en">Careful Queries, Credible Results: Teaching RAG Models Advanced Web Search Tools with Reinforcement Learning</a>
-        </li>
-        <li class="paper">
-          <span class="venue">IJCV 2026</span>
-          <a class="paper-title" href="https://link.springer.com/article/10.1007/s11263-025-02611-3" lang="en">TCDiff++: An End-to-End Trajectory-Controllable Diffusion Model for Harmonious Music-Driven Group Choreography</a>
-        </li>
-        <li class="paper">
-          <span class="venue">ICML 2025</span>
-          <a class="paper-title" href="https://proceedings.mlr.press/v267/dai25m.html" lang="en">MindAligner: Explicit Brain Functional Alignment for Cross-Subject Visual Decoding from Limited fMRI Data</a>
-        </li>
-        <li class="paper">
-          <span class="venue">AAAI 2025 · Oral</span>
-          <a class="paper-title" href="https://ojs.aaai.org/index.php/AAAI/article/view/32268" lang="en">Harmonious Music-driven Group Choreography with Trajectory-Controllable Diffusion</a>
-        </li>
-        <li class="paper">
-          <span class="venue">ICASSP 2024 · Oral</span>
-          <a class="paper-title" href="https://ieeexplore.ieee.org/document/10446237" lang="en">Text2Avatar: Text to 3D Human Avatar Generation with Codebook-Driven Body Controllable Attribute</a>
-        </li>
-        <li class="paper">
-          <span class="venue">ICASSP 2024</span>
-          <a class="paper-title" href="https://ieeexplore.ieee.org/document/10447825" lang="en">Exploring Multi-Modal Control in Music-Driven Dance Generation</a>
-        </li>
+
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20300'%3E%3C/svg%3E" data-src="/images/logo_bytedance-300.webp" data-srcset="/images/logo_bytedance-200.webp 200w, /images/logo_bytedance-300.webp 300w" sizes="200px" width="300" height="300" data-observe-image="" style="aspect-ratio:300 / 300;" alt="字节跳动 ByteDance" loading="lazy" decoding="async" />
+<noscript><img src="/images/logo_bytedance-300.webp" alt="字节跳动 ByteDance" width="300" height="300" style="aspect-ratio:300 / 300;" loading="lazy" decoding="async" /></noscript>
+
+</div></div>
+<div class="paper-box-text">
+          <p><strong>字节跳动 ByteDance · 国际电商部门</strong>   <em>2026.06 - 2026.08</em></p>
+
+          <p><strong>🤝 校企合作项目 · 新加坡</strong></p>
+
+          <p>📍 期间在新加坡开展为期一个月的线下实习</p>
+
+          <ul>
+            <li>围绕购物任务中智能体自动化工作流的优化开展研究与实践，以 ShoppingComp 为评测基准，依据任务执行结果与评测反馈迭代工作流策略。</li>
+            <li>构建基于 harness 自进化的自动化优化流程，将任务执行、效果评测与反馈驱动的策略改进串联，支持候选工作流的持续迭代与对比评估。</li>
+          </ul>
+        </div>
+</div>
+
+      <div class="paper-box internship-box"><div class="paper-box-image"><div>
+
+
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E" data-src="/images/logo_kuaishou-200.webp" data-srcset="/images/logo_kuaishou-200.webp 200w" sizes="200px" width="200" height="200" data-observe-image="" style="aspect-ratio:200 / 200;" alt="快手" loading="lazy" decoding="async" />
+<noscript><img src="/images/logo_kuaishou-200.webp" alt="快手" width="200" height="200" style="aspect-ratio:200 / 200;" loading="lazy" decoding="async" /></noscript>
+
+</div></div>
+<div class="paper-box-text">
+          <p><strong>快手 Kuaishou · 核心推荐部门 / 基模算法部门</strong>   <em>2026.03 - 2026.06</em></p>
+
+          <p><strong>🏅 K-Star 人才计划</strong></p>
+
+          <p>📄 产出: OneReason 技术报告已公开</p>
+
+          <p>💼 参与快手推荐推理基座模型全流程开发：经历多轮 RFT、GRPO、OPSD 等策略与多阶段训练迭代，按日迭代训练与评测，使用千卡级集群协同推进；<strong>主导核心 CoT 蒸馏方向</strong>，系统定位 think &lt; non-think 性能瓶颈，设计并验证 CoT 构建方案，最终方案被论文正式采用；后续进一步研发改进版 CoT，经多轮验证性能较当时内部版本提升约 80%，不到一个月取得行业领先结果</p>
+        </div>
+</div>
+
+      <div class="paper-box internship-box"><div class="paper-box-image"><div>
+
+
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E" data-src="/images/logo_meituan-200.webp" data-srcset="/images/logo_meituan-200.webp 200w" sizes="200px" width="200" height="200" data-observe-image="" style="aspect-ratio:200 / 200;" alt="美团" loading="lazy" decoding="async" />
+<noscript><img src="/images/logo_meituan-200.webp" alt="美团" width="200" height="200" style="aspect-ratio:200 / 200;" loading="lazy" decoding="async" /></noscript>
+
+</div></div>
+<div class="paper-box-text">
+          <p><strong>美团 Meituan · 对话智能体方向</strong>   <em>2025.08 - 2026.02</em></p>
+
+          <p><strong>🏅 北斗人才计划</strong></p>
+
+          <p>📄 产出: ACL 2026*1, EMNLP 2026*1, ICML 2026*1, NeurIPS 2026*1</p>
+
+          <p>💼 主导 Agentic RAG 与服务对话 Agent 研究：提出 SEAD 自进化 Agent 框架（ACL26）、SAGE 服务对话评测基准</p>
+        </div>
+</div>
+
+      <div class="paper-box internship-box"><div class="paper-box-image"><div>
+
+
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E" data-src="/images/logo_antgroup-200.webp" data-srcset="/images/logo_antgroup-200.webp 200w" sizes="200px" width="200" height="200" data-observe-image="" style="aspect-ratio:200 / 200;" alt="蚂蚁集团" loading="lazy" decoding="async" />
+<noscript><img src="/images/logo_antgroup-200.webp" alt="蚂蚁集团" width="200" height="200" style="aspect-ratio:200 / 200;" loading="lazy" decoding="async" /></noscript>
+
+</div></div>
+<div class="paper-box-text">
+          <p><strong>蚂蚁集团 Ant Group · 研究型实习生</strong>   <em>2025.03 - 2025.08</em></p>
+
+          <p><strong>🏅 研究型实习（杭州）</strong></p>
+
+          <p>📄 产出: AAAI 2026*1, EMNLP 2026*1, DAGENT / Rehearsal-RL 等多跳推理工作流工作</p>
+
+          <p>✨ 亮点: 参与的技术报告 Atom-Searcher 已公开，GitHub 获得 300+ Stars</p>
+
+          <p>💼 RAG + RL 方向研究：提出 WebFilter 知识过滤框架（AAAI26）、EviNote-RAG 证据笔记增强方法</p>
+        </div>
+</div>
+
+    </div>
+</details>
+
+  <details>
+<summary style="font-size:1.1em; font-weight:bold; cursor:pointer; padding:8px 0;">
+🔬 科研实习 (Research)
+</summary>
+<div>
+
+      <div class="paper-box internship-box"><div class="paper-box-image"><div>
+
+
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E" data-src="/images/logo_shailab-200.webp" data-srcset="/images/logo_shailab-200.webp 200w" sizes="200px" width="200" height="200" data-observe-image="" style="aspect-ratio:200 / 200;" alt="上海AI Lab" loading="lazy" decoding="async" />
+<noscript><img src="/images/logo_shailab-200.webp" alt="上海AI Lab" width="200" height="200" style="aspect-ratio:200 / 200;" loading="lazy" decoding="async" /></noscript>
+
+</div></div>
+<div class="paper-box-text">
+          <p><strong>上海人工智能实验室 Shanghai AI Lab · 浦江实验室</strong>   <em>2024.09 - 2025.03</em></p>
+
+          <p>📍 上海 · 实习生 (Intern)</p>
+
+          <p>💡 产出: ICML 2025 *1</p>
+        </div>
+</div>
+
+      <div class="paper-box internship-box"><div class="paper-box-image"><div>
+
+
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E" data-src="/images/logo_guangming-200.webp" data-srcset="/images/logo_guangming-200.webp 200w" sizes="200px" width="200" height="200" data-observe-image="" style="aspect-ratio:200 / 200;" alt="光明实验室" loading="lazy" decoding="async" />
+<noscript><img src="/images/logo_guangming-200.webp" alt="光明实验室" width="200" height="200" style="aspect-ratio:200 / 200;" loading="lazy" decoding="async" /></noscript>
+
+</div></div>
+<div class="paper-box-text">
+          <p><strong>光明实验室 Guangming Laboratory</strong>   <em>2024.06 - 2024.09</em></p>
+
+          <p>📍 深圳 · 论文合作者</p>
+
+          <p>💡 产出: TPAMI 2025 *1</p>
+        </div>
+</div>
+
+      <div class="paper-box internship-box"><div class="paper-box-image"><div>
+
+
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E" data-src="/images/logo_nju-200.webp" data-srcset="/images/logo_nju-200.webp 200w" sizes="200px" width="200" height="200" data-observe-image="" style="aspect-ratio:200 / 200;" alt="南京大学" loading="lazy" decoding="async" />
+<noscript><img src="/images/logo_nju-200.webp" alt="南京大学" width="200" height="200" style="aspect-ratio:200 / 200;" loading="lazy" decoding="async" /></noscript>
+
+</div></div>
+<div class="paper-box-text">
+          <p><strong>南京大学 NJU · 苏州校区</strong>   <em>2024.05 - 2024.08</em></p>
+
+          <p>📍 江苏苏州 · 科研助理 (RA)</p>
+
+          <p>💡 产出: AAAI 2025 👑Oral *1</p>
+        </div>
+</div>
+
+      <div class="paper-box internship-box"><div class="paper-box-image"><div>
+
+
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E" data-src="/images/logo_thugsz-200.webp" data-srcset="/images/logo_thugsz-200.webp 200w" sizes="200px" width="200" height="200" data-observe-image="" style="aspect-ratio:200 / 200;" alt="清华深研院" loading="lazy" decoding="async" />
+<noscript><img src="/images/logo_thugsz-200.webp" alt="清华深研院" width="200" height="200" style="aspect-ratio:200 / 200;" loading="lazy" decoding="async" /></noscript>
+
+</div></div>
+<div class="paper-box-text">
+          <p><strong>清华大学深圳国际研究生院 SIGS</strong>   <em>2023.04 - 2024.03</em></p>
+
+          <p>📍 深圳 · 科研助理 (RA)</p>
+
+          <p>💡 产出: ICASSP 2024 👑Oral *1, ICASSP 2024 *1</p>
+        </div>
+</div>
+
+    </div>
+</details>
+
+  <p><span class="anchor" id="-news"></span></p>
+
+  <h1 id="news">🔥 News</h1>
+
+  <h3 id="section">2026</h3>
+  <ul>
+    <li><em>2026.08</em>: 🎉 共一论文 EviNote-RAG、SAGE 被 EMNLP 2026 接收!</li>
+    <li><em>2026.06</em>: 🎉 OneReason 技术报告公开：业界首个在工业推荐场景中让 thinking 模式稳定优于 non-thinking 模式的推荐推理基座模型。</li>
+    <li><em>2026.05</em>: 🎉 一作论文 SEAD 被 ACL 2026 接收!</li>
+    <li><em>2026.04</em>: 🎉 SAGE 基准论文公开至 arXiv!</li>
+    <li><em>2026.03</em>: 🚀 以 K-star 身份（人才计划）加入快手 OneRec 团队</li>
+  </ul>
+
+  <details>
+<summary><strong>2025</strong></summary>
+<div>
+
+      <h3 id="section-1">2025</h3>
+      <ul>
+        <li><em>2025.12</em>: 🎉 共一论文 GreenPlanner 被 CVPR 2026 接收!</li>
+        <li><em>2025.10</em>: 🎉 WebFilter / LogicBench 分别被 AAAI 2026 接收（LogicBench 为 👑Oral）!</li>
+        <li><em>2025.09</em>: 🎉 EviNote-RAG 论文公开至 arXiv!</li>
+        <li><em>2025.08</em>: 🚀 以 北斗人才身份（人才计划）加入美团</li>
+        <li><em>2025.08</em>: 🎉 CARD 被 EMNLP 2025 接收!</li>
+        <li><em>2025.08</em>: 🎉 Atom-Searcher 技术报告公开至 arXiv!</li>
+        <li><em>2025.07</em>: 🎉 RealFactBench 被 ACM MM 2025 Datasets Track 接收!</li>
+        <li><em>2025.07</em>: 🎉 MRED-14 被 ACM MM 2025 接收为 👑Oral!</li>
+        <li><em>2025.07</em>: 🎉 RAMA 论文公开至 arXiv，并被 WWW 2026 Workshop 接收!</li>
+        <li><em>2025.06</em>: 🎉 TCDiff++ 论文公开至 arXiv（IJCV 2025 版本）!</li>
+        <li><em>2025.05</em>: 🎉 MindAligner 被 ICML 2025 接收!</li>
+        <li><em>2025.05</em>: 🎉 FloorPlan-LLaMa 被 ACL 2025 接收为 👑Oral，⭐SAC Highlight!</li>
       </ul>
 
-      <h3>公开预印本</h3>
-      <ul class="papers">
-        <li class="paper">
-          <span class="venue">arXiv 2026</span>
-          <div>
-            <a class="paper-title" href="https://arxiv.org/abs/2611.05862" lang="en">CARTBench: Rubric-Based Evaluation of Shopping Advice for Complex and Ambiguous Requests with Timelines</a>
-            <p class="paper-note">面向复杂和模糊的多轮购物需求，基于真实商品证据与 1,328 条专家标注标准评估推荐质量。<a href="https://github.com/Da1yuqin/CARTBench">代码和数据</a></p>
-          </div>
-        </li>
-        <li class="paper">
-          <span class="venue">arXiv 2026</span>
-          <a class="paper-title" href="https://arxiv.org/abs/2607.23491" lang="en">PlanCraft: Sketch, Refine, and Furnish for Architect-Inspired Progressive 3D Residential Scene Generation</a>
-        </li>
+    </div>
+</details>
+
+  <details>
+<summary><strong>2024</strong></summary>
+<div>
+
+      <h3 id="section-2">2024</h3>
+      <ul>
+        <li><em>2024.10</em>: 🎉 一作论文 TCDiff 被 AAAI 2025 接收为 👑Oral!</li>
+        <li><em>2024.03</em>: 🎉 TCDiff 论文公开至 arXiv!</li>
       </ul>
 
-      <details class="details">
-        <summary>技术报告与合作论文</summary>
-        <ul class="papers">
-          <li class="paper"><span class="venue">技术报告 · 2026</span><a class="paper-title" href="https://arxiv.org/abs/2606.06260" lang="en">OneReason: A System Report on Reasoning-Enhanced LLM for Recommendation</a></li>
-          <li class="paper"><span class="venue">技术报告 · 2025</span><a class="paper-title" href="https://arxiv.org/abs/2508.12800" lang="en">Atom-Searcher: Enhancing Agentic Deep Research via Fine-Grained Atomic Thought Reward</a></li>
-          <li class="paper"><span class="venue">ICML 2026</span><a class="paper-title" href="https://arxiv.org/abs/2602.22697" lang="en">Reinforcing Real-world Service Agents: Balancing Utility and Cost in Task-oriented Dialogue</a></li>
-          <li class="paper"><span class="venue">NeurIPS 2026</span><a class="paper-title" href="https://arxiv.org/abs/2605.22240" lang="en">Unlocking Proactivity in Task-Oriented Dialogue</a></li>
-          <li class="paper"><span class="venue">ACM MM 2025</span><a class="paper-title" href="https://arxiv.org/abs/2506.12538" lang="en">RealFactBench: A Benchmark for Evaluating Large Language Models in Real-World Fact-Checking</a></li>
-          <li class="paper"><span class="venue">ACL 2025 · Oral</span><a class="paper-title" href="https://aclanthology.org/2025.acl-long.331/" lang="en">FloorPlan-LLaMa: Aligning Architects’ Feedback and Domain Knowledge in Architectural Floor Plan Generation</a></li>
+    </div>
+</details>
+
+  <p><span class="anchor" id="-publications"></span></p>
+
+  <h1 id="publications">📝 Publications</h1>
+
+  <h2 id="tech-reports2">Tech Reports（2）</h2>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">Tech Report 2026</div>
+
+<a href="/images/onereason_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201298%20562'%3E%3C/svg%3E" data-src="/images/onereason_mainfig-1298.webp" data-srcset="/images/onereason_mainfig-480.webp 480w, /images/onereason_mainfig-960.webp 960w, /images/onereason_mainfig-1298.webp 1298w" sizes="(max-width: 768px) 90vw, 400px" width="1298" height="562" data-observe-image="" style="aspect-ratio:1298 / 562;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/onereason_mainfig-1298.webp" alt="论文配图" width="1298" height="562" style="aspect-ratio:1298 / 562;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[Tech Report]<a href="https://arxiv.org/abs/2606.06260">OneReason: A System Report on Reasoning-Enhanced LLM for Recommendation</a>
+<a href="https://arxiv.org/abs/2606.06260">[arXiv]</a> <a href="https://www.jiqizhixin.com/articles/2026-06-09-18">[机器之心]</a> <a href="https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fwm%2F2026-06-12%2Fdoc-iniceccr2137617.shtml">[智东西]</a></p>
+
+      <p>OneRec Team (Core Contributor, including <strong>Yuqin Dai</strong>)</p>
+      <ul>
+        <li>业界首个在工业推荐场景中让 thinking 模式稳定优于 non-thinking 模式的推荐推理基座模型。</li>
+        <li>经历全流程模型开发：多轮 RFT、OPD、GRPO 等训练策略迭代，千卡集群训练。</li>
+        <li>构建的 CoT 方案被论文最终版本采用，在多方案验证中取得最佳效果。</li>
+      </ul>
+
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">Tech Report 2025</div>
+
+<a href="/images/atom_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201376%20528'%3E%3C/svg%3E" data-src="/images/atom_mainfig-1376.webp" data-srcset="/images/atom_mainfig-480.webp 480w, /images/atom_mainfig-960.webp 960w, /images/atom_mainfig-1376.webp 1376w" sizes="(max-width: 768px) 90vw, 400px" width="1376" height="528" data-observe-image="" style="aspect-ratio:1376 / 528;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/atom_mainfig-1376.webp" alt="论文配图" width="1376" height="528" style="aspect-ratio:1376 / 528;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[Tech Report]<a href="https://arxiv.org/pdf/2508.12800">Atom-Searcher: Enhancing Agentic Deep Research via Fine-Grained Atomic Thought Reward</a>
+<a href="https://arxiv.org/pdf/2508.12800">[arXiv]</a> <a href="https://github.com/antgroup/Research-Venus">[Github]</a> <a href="https://zhuanlan.zhihu.com/p/1944058738945291292">[机器之心]</a></p>
+
+      <p><a href="https://github.com/antgroup/Research-Venus"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/antgroup/Research-Venus?style=social" alt="GitHub Stars" /></a> <a href="https://github.com/antgroup/Research-Venus/forks"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/antgroup/Research-Venus?style=social" alt="GitHub Forks" /></a></p>
+
+      <p>Yong Deng∗, Guoqing Wang∗, Zhenzhe Ying∗, Xiaofeng Wu∗, Jinzhen Lin, Wenwen Xiong, <strong>Yuqin Dai</strong>, Shuo Yang, Zhanwei Zhang, Qiwen Wang, Yang Qin, Changhua Meng</p>
+      <ul>
+        <li>提出全新的”原子思维”范式：将大模型的推理过程拆解为细粒度的功能单元，从而引导模型进行更清晰、更深入的推理。</li>
+        <li>设计原子思维奖励机制（ATR）及课程式聚合策略：通过将 ATR 与最终结果奖励结合，缓解了策略优化中的梯度冲突和奖励稀疏问题。</li>
+        <li>构建 Atom-Searcher 框架并验证效果：基于原子思维与奖励聚合策略，在七个基准测试上超越现有最优方法。</li>
+      </ul>
+
+    </div>
+</div>
+
+  <h2 id="section-3">一作/共一论文(17)</h2>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
+
+<a href="/images/shoprecbench_framework.png" class="image-popup" aria-label="查看原图：CARTBench framework：数据来源、案例选择、评价标准设计与专家标注、回复生成及评价">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20863'%3E%3C/svg%3E" data-src="/images/shoprecbench_framework-1600.webp" data-srcset="/images/shoprecbench_framework-480.webp 480w, /images/shoprecbench_framework-960.webp 960w, /images/shoprecbench_framework-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="863" data-observe-image="" style="aspect-ratio:1600 / 863;width:100%;height:auto;" alt="CARTBench framework：数据来源、案例选择、评价标准设计与专家标注、回复生成及评价" loading="lazy" decoding="async" />
+<noscript><img src="/images/shoprecbench_framework-1600.webp" alt="CARTBench framework：数据来源、案例选择、评价标准设计与专家标注、回复生成及评价" width="1600" height="863" style="aspect-ratio:1600 / 863;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[arXiv26]<a href="https://arxiv.org/abs/2611.05862">CARTBench: Rubric-Based Evaluation of Shopping Advice for Complex and Ambiguous Requests with Timelines</a>
+<a href="https://github.com/Da1yuqin/CARTBench">[Github]</a></p>
+
+      <p><strong>Yuqin Dai</strong>*, Zhanwei Zhang*, Honghui Yang, Zhouheng Yao, Yueqi Zhang, Jingyu He, Chaoyang Shi, Fanding Wei, Boyuan Pan†, Kai Xu, Yao Hu, Yongliang Shen†</p>
+
+      <ul>
+        <li>构建面向复杂与模糊购物需求的对话推荐评测基准，覆盖 17 个零售领域、169 个案例和 1,603 条真实商品网页记录。</li>
+        <li>专家标注并审核 1,328 条案例评价标准，分别评估基础能力、额外决策帮助与安全性，检查需求变化、事实依据及推荐方案的可行性。</li>
+        <li>评测 7 个商业 API 模型与 3 个本地开源模型，揭示无依据的商品描述、不合理的适用性推断和过早确定模糊需求等共性问题。</li>
+      </ul>
+
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">ACL 2026</div>
+
+<a href="/images/SEAD_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20594'%3E%3C/svg%3E" data-src="/images/SEAD_mainfig-1600.webp" data-srcset="/images/SEAD_mainfig-480.webp 480w, /images/SEAD_mainfig-960.webp 960w, /images/SEAD_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="594" data-observe-image="" style="aspect-ratio:1600 / 594;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/SEAD_mainfig-1600.webp" alt="论文配图" width="1600" height="594" style="aspect-ratio:1600 / 594;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[ACL26]<a href="https://arxiv.org/abs/2602.03548">SEAD: Self-Evolving Agent for Multi-Turn Service Dialogue</a></p>
+
+      <p><a href="https://github.com/Da1yuqin/SEAD"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/Da1yuqin/SEAD?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/Da1yuqin/SEAD"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/Da1yuqin/SEAD?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/Da1yuqin/SEAD">[Github]</a></p>
+
+      <p><strong>Yuqin Dai</strong>, Ning Gao, Wei Zhang, Jie Wang, Zichen Luo, Jinpeng Wang, Yujie Wang, Ruiyuan Wu, Chaozheng Wang.</p>
+      <ul>
+        <li>提出SEAD框架：首个面向服务对话的自进化智能体，无需大规模人工标注数据，有效解决数据稀缺与质量差的难题。</li>
+        <li>创新解耦机制：将用户画像控制与角色扮演分离，构建公平的对抗博弈与自适应课程学习环境，避免训练失衡。</li>
+        <li>性能显著领先：任务完成率提升17.6%，对话效率提升11.1%，效果显著优于现有开源基座及商业闭源模型。</li>
+      </ul>
+
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">AAAI2025 Oral🥇</div>
+
+<a href="/images/TCDiff_mainfig.jpg" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20739'%3E%3C/svg%3E" data-src="/images/TCDiff_mainfig-1600.webp" data-srcset="/images/TCDiff_mainfig-480.webp 480w, /images/TCDiff_mainfig-960.webp 960w, /images/TCDiff_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="739" data-observe-image="" style="aspect-ratio:1600 / 739;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/TCDiff_mainfig-1600.webp" alt="论文配图" width="1600" height="739" style="aspect-ratio:1600 / 739;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[AAAI25 Oral]<a href="https://arxiv.org/pdf/2403.06189">Harmonious Group Choreography with Trajectory-Controllable Diffusion</a></p>
+
+      <p><a href="https://github.com/Da1yuqin/TCDiff"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/Da1yuqin/TCDiff?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/Da1yuqin/TCDiff"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/Da1yuqin/TCDiff?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/Da1yuqin/TCDiff">[Github]</a> <a href="https://wanluzhu.github.io/TCDiffusion/">[Project Page]</a></p>
+
+      <p><strong>Yuqin Dai</strong>, Wanlu Zhu, Ronghui Li, Zeping Ren, Xiangzheng Zhou, Xiu Li, Jun Li, Jian Yang.</p>
+      <ul>
+        <li>发现并提出领域内存在的问题: 舞者混淆(Dancer Ambiguity)现象. 为后续研究提供指引与思路.</li>
+        <li>TCDiff 是当前 SOTA 的多人舞蹈生成模型, 能够较好的解决舞者混淆(Dancer Ambiguity)现象.</li>
+        <li>提出了 Footwork Adaptor 模块, 能有效缓解多人舞蹈生成中的脚步滑动问题(Foot Slide).</li>
+        <li>提出了 Fusion Projection 插件, 该插件占用较小的计算资源, 能够有效解决舞者混淆(Dancer Ambiguity)现象</li>
+      </ul>
+
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">EMNLP 2026</div>
+
+<a href="/images/EviNoteRAG_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201151%20626'%3E%3C/svg%3E" data-src="/images/EviNoteRAG_mainfig-1151.webp" data-srcset="/images/EviNoteRAG_mainfig-480.webp 480w, /images/EviNoteRAG_mainfig-960.webp 960w, /images/EviNoteRAG_mainfig-1151.webp 1151w" sizes="(max-width: 768px) 90vw, 400px" width="1151" height="626" data-observe-image="" style="aspect-ratio:1151 / 626;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/EviNoteRAG_mainfig-1151.webp" alt="论文配图" width="1151" height="626" style="aspect-ratio:1151 / 626;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[EMNLP26]<a href="https://aclanthology.org/2026.emnlp-main.2108/">EviNoteRAG: Enhancing RAG Models via Quality-Augmented Evidence Notes</a></p>
+
+      <p><a href="https://github.com/Da1yuqin/EviNoteRAG"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/Da1yuqin/EviNoteRAG?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/Da1yuqin/EviNoteRAG"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/Da1yuqin/EviNoteRAG?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/Da1yuqin/EviNoteRAG">[Github]</a>
+<a href="https://mp.weixin.qq.com/s/FOo38trc3OSEx2EXqVwyFA">[机器之心]</a></p>
+
+      <p><strong>Yuqin Dai</strong>*, Guoqing Wang*, Yuan Wang*, Zhouheng Yao, Kairan Dou, Kaichen Zhou, Zhanwei Zhang, Shuo Yang, Fei Tang, Jun Yin, Pengyu Zeng, Can Yi, Changhua Meng, Yuchen Zhou, Yongliang Shen, Shuai Lu</p>
+
+      <ul>
+        <li>我们提出 EviNote-RAG 框架，将“检索-回答”模式改为“检索-笔记-回答”，提升信息提炼和推理可靠性。</li>
+        <li>引入类人类的检索式摘要机制，生成支持性证据笔记（SENs），突出关键信息和不确定点，减少噪音、提升聚焦。</li>
+        <li>方法在多个问答基准上达到 SOTA，不仅效果显著提升，还大幅增强训练稳定性和效率，例如在 HotpotQA、Bamboogle、2Wiki 上分别提升 F1 20% (+0.093)、40% (+0.151)、91% (+0.256)。</li>
+      </ul>
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">AAAI 2026</div>
+
+<a href="/images/WebFilter_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201195%20550'%3E%3C/svg%3E" data-src="/images/WebFilter_mainfig-1195.webp" data-srcset="/images/WebFilter_mainfig-480.webp 480w, /images/WebFilter_mainfig-960.webp 960w, /images/WebFilter_mainfig-1195.webp 1195w" sizes="(max-width: 768px) 90vw, 400px" width="1195" height="550" data-observe-image="" style="aspect-ratio:1195 / 550;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/WebFilter_mainfig-1195.webp" alt="论文配图" width="1195" height="550" style="aspect-ratio:1195 / 550;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[AAAI26]<a href="https://arxiv.org/pdf/2508.07956">Careful Queries, Credible Results: Teaching RAG Models Advanced Web Search Tools with Reinforcement Learning</a></p>
+
+      <p><a href="https://github.com/GuoqingWang1/WebFilter"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/GuoqingWang1/WebFilter?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/GuoqingWang1/WebFilter"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/GuoqingWang1/WebFilter?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/GuoqingWang1/WebFilter">[Github]</a></p>
+
+      <p><strong>Yuqin Dai</strong>*, Shuo Yang*, Guoqing Wang*, Yong Deng, Zhanwei Zhang, Jun Yin, Pengyu Zeng, Zhenzhe Ying, Changhua Meng, Can Yi, Yuchen Zhou, Weiqiang Wang, Shuai Lu</p>
+      <ul>
+        <li>我们提出了 WebFilter 框架，将检索过程建模为马尔可夫决策过程，并通过强化学习训练大语言模型使用高级网页搜索操作符，从而在真实网络环境中有效过滤虚假信息。</li>
+        <li>设计了信息过滤奖励策略，结合“来源限制奖励”和“检索精度奖励”，同时优化查询行为与检索结果质量，显著提高了检索精准度与可信度。</li>
+        <li>实验表明，WebFilter 在多项问答基准上取得了最优性能，高级搜索操作符的使用率由 10% 提升至 75%，并在域内与跨域任务中均展现出强泛化能力。</li>
+      </ul>
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">IJCV 2025</div>
+
+<a href="/images/TCDiffpp_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201472%20561'%3E%3C/svg%3E" data-src="/images/TCDiffpp_mainfig-1472.webp" data-srcset="/images/TCDiffpp_mainfig-480.webp 480w, /images/TCDiffpp_mainfig-960.webp 960w, /images/TCDiffpp_mainfig-1472.webp 1472w" sizes="(max-width: 768px) 90vw, 400px" width="1472" height="561" data-observe-image="" style="aspect-ratio:1472 / 561;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/TCDiffpp_mainfig-1472.webp" alt="论文配图" width="1472" height="561" style="aspect-ratio:1472 / 561;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[IJCV25]<a href="https://arxiv.org/pdf/2506.18671">TCDiff++: An End-to-end Trajectory-Controllable Diffusion Model for Harmonious Music-Driven Group Choreography</a></p>
+
+      <p><a href="https://github.com/Da1yuqin/TCDiffpp"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/Da1yuqin/TCDiffpp?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/Da1yuqin/TCDiffpp"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/Da1yuqin/TCDiffpp?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/Da1yuqin/TCDiffpp">[Github]</a> <a href="https://da1yuqin.github.io/TCDiffpp.website/">[Project Page]</a>
+<a href="https://mp.weixin.qq.com/s/8iZuFqae_sRgTBlHLOJGMg">[新智元]</a></p>
+
+      <p><strong>Yuqin Dai</strong>*, Wanlu Zhu*, Ronghui Li, Xiu Li, Zhenyu Zhang, Jun Li,Jian Yang</p>
+      <ul>
+        <li>我们提出TCDiff++, 一种端到端版本的群舞生成模型。</li>
+        <li>我们引入位置嵌入和一致性损失，防止碰撞并保持合理间距。</li>
+        <li>模型加入换位信息和脚步自适应器，减少脚滑并提升一致性。</li>
+        <li>优化长时生成效果，提出长序列采样与解码器，优化长舞蹈生成的连贯性。</li>
+      </ul>
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICML 2025</div>
+
+<a href="/images/mindaligner_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201544%20562'%3E%3C/svg%3E" data-src="/images/mindaligner_mainfig-1544.webp" data-srcset="/images/mindaligner_mainfig-480.webp 480w, /images/mindaligner_mainfig-960.webp 960w, /images/mindaligner_mainfig-1544.webp 1544w" sizes="(max-width: 768px) 90vw, 400px" width="1544" height="562" data-observe-image="" style="aspect-ratio:1544 / 562;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/mindaligner_mainfig-1544.webp" alt="论文配图" width="1544" height="562" style="aspect-ratio:1544 / 562;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[ICML25]<a href="https://arxiv.org/pdf/2502.05034">MindAligner: Explicit Brain Functional Alignment for Cross-Subject Visual Decoding from Limited fMRI Data</a></p>
+
+      <p><a href="https://github.com/Da1yuqin/MindAligner"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/Da1yuqin/MindAligner?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/Da1yuqin/MindAligner"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/Da1yuqin/MindAligner?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/Da1yuqin/TCDiff">[Github]</a></p>
+
+      <p><strong>Yuqin Dai</strong>*, Zhouheng Yao*, Chunfeng Song, Qihao Zheng, Weijian Mai, Kunyu Peng, Shuai Lu, Wanli Ouyang, Jian Yang, Jiamin Wu.</p>
+      <ul>
+        <li>我们提出了MindAligner，这是第一个显式的大脑对齐框架，能够在数据有限的情况下实现跨个体的视觉解码和大脑功能分析。</li>
+        <li>我们提出了一种大脑转移矩阵，用于建立不同个体之间的细粒度功能对应关系。该矩阵通过大脑功能对齐模块进行优化，采用多层次对齐损失实现软性跨个体映射。</li>
+        <li>实验表明，MindAligner在视觉解码任务中，只有6%的模型参数被学习时，便超越了现有的最先进方法。</li>
+        <li>我们进行了跨个体的大脑功能可视化研究，发现早期视觉皮层在不同个体间活动相似，而与记忆和空间导航相关的高级视觉皮层则表现出显著的个体间差异。</li>
+      </ul>
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">EMNLP 2026</div>
+
+<a href="/images/SAGE_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20935'%3E%3C/svg%3E" data-src="/images/SAGE_mainfig-1600.webp" data-srcset="/images/SAGE_mainfig-480.webp 480w, /images/SAGE_mainfig-960.webp 960w, /images/SAGE_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="935" data-observe-image="" style="aspect-ratio:1600 / 935;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/SAGE_mainfig-1600.webp" alt="论文配图" width="1600" height="935" style="aspect-ratio:1600 / 935;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[EMNLP26]<a href="https://aclanthology.org/2026.findings-emnlp.1191/">SAGE: An Extensible Benchmark for Service Agent Graph-guided Evaluation</a>
+<a href="https://github.com/lingshi6565/SAGE-Bench">[Github]</a></p>
+
+      <p>Ling Shi*, <strong>Yuqin Dai</strong>*, Ziyin Wang, Wei Zhang, Ning Gao, Chaozheng Wang, Xinwei Wu, Yujie Wang, Wei He, Jinpeng Wang, Linlong Xu, Deyi Xiong</p>
+      <ul>
+        <li>提出SAGE基准，将非结构化SOP形式化为动态对话图，实现逻辑合规与路径覆盖验证。</li>
+        <li>引入对抗意图分类与扩展机制，支持低成本跨域部署及自动对话数据合成。</li>
+        <li>发现模型存在”执行鸿沟”与”共情韧性”：能识别意图但执行错误，对抗下仍礼貌。</li>
+      </ul>
+
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
+
+<a href="/images/dagent.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20466%20266'%3E%3C/svg%3E" data-src="/images/dagent-466.webp" data-srcset="/images/dagent-466.webp 466w" sizes="(max-width: 768px) 90vw, 400px" width="466" height="266" data-observe-image="" style="aspect-ratio:466 / 266;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/dagent-466.webp" alt="论文配图" width="466" height="266" style="aspect-ratio:466 / 266;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[arXiv26][DAGENT: Optimizing Multi-Hop RAG as Executable Reasoning Workflows]</p>
+
+      <p><strong>Jingyu He</strong>*, <strong>Yuqin Dai</strong>*, Kaiwen Zhang, Hang Zhang, Shangke Lyu, Yuchen Yan, Haiwen Hong, Hong Zhao, Yao Fu, Weiming Lu, Yiquan Wu, Yongliang Shen</p>
+      <ul>
+        <li>提出 DAGENT 框架，将多跳 RAG 过程建模为可执行推理工作流，实现结构化的检索-推理路径规划。</li>
+        <li>通过工作流优化策略，显著提升多跳问答场景下的检索精度与推理质量。</li>
+        <li>在多个多跳问答基准上取得优于现有 RAG 方法的性能。</li>
+      </ul>
+
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
+
+<a href="/images/RemedyRAG_mainfig.png" class="image-popup" aria-label="查看原图：Discover, Verify, and Assemble workflows for Agentic RAG">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20805'%3E%3C/svg%3E" data-src="/images/RemedyRAG_mainfig-1600.webp" data-srcset="/images/RemedyRAG_mainfig-480.webp 480w, /images/RemedyRAG_mainfig-960.webp 960w, /images/RemedyRAG_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="805" data-observe-image="" style="aspect-ratio:1600 / 805;width:100%;height:auto;" alt="Discover, Verify, and Assemble workflows for Agentic RAG" loading="lazy" decoding="async" />
+<noscript><img src="/images/RemedyRAG_mainfig-1600.webp" alt="Discover, Verify, and Assemble workflows for Agentic RAG" width="1600" height="805" style="aspect-ratio:1600 / 805;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p><strong>[arXiv26] Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG</strong></p>
+
+      <p><strong>Hua Ye</strong>*, <strong>Yuqin Dai</strong>*, Yijun Li, Yuchen Yan, Zhipiao Liu, Hongwei Yang, Yiquan Wu, Wenqi Zhang, Weiming Lu, Yongliang Shen</p>
+
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
+
+<a href="/images/rehearsal-rl.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20824%20696'%3E%3C/svg%3E" data-src="/images/rehearsal-rl-824.webp" data-srcset="/images/rehearsal-rl-480.webp 480w, /images/rehearsal-rl-824.webp 824w" sizes="(max-width: 768px) 90vw, 400px" width="824" height="696" data-observe-image="" style="aspect-ratio:824 / 696;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/rehearsal-rl-824.webp" alt="论文配图" width="824" height="696" style="aspect-ratio:824 / 696;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[arXiv26][Have LLMs Truly Learned to Search? Rehearsal-Guided Execution for Robust Agentic RAG]</p>
+
+      <p><strong>Jinyan Chen</strong>*, <strong>Yuqin Dai</strong>*, Yijun Li, Yuchen Yan, Zhipiao Liu, Hongwei Yang, Yiquan Wu, Wenqi Zhang, Weiming Lu, Yongliang Shen</p>
+      <ul>
+        <li>提出 Rehearsal-RL 框架，通过”排练-执行”两阶段范式增强 LLM 的搜索规划能力与鲁棒性。</li>
+        <li>引入排练引导机制，让模型在正式执行检索前先进行轻量预演，减少无效搜索与推理偏差。</li>
+        <li>在多个 RAG 基准上验证了方法的有效性，显著提升 Agentic RAG 在复杂查询场景下的表现。</li>
+      </ul>
+
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">CVPR 2026</div>
+
+<a href="/images/GreenPlanner_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20811'%3E%3C/svg%3E" data-src="/images/GreenPlanner_mainfig-1600.webp" data-srcset="/images/GreenPlanner_mainfig-480.webp 480w, /images/GreenPlanner_mainfig-960.webp 960w, /images/GreenPlanner_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="811" data-observe-image="" style="aspect-ratio:1600 / 811;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/GreenPlanner_mainfig-1600.webp" alt="论文配图" width="1600" height="811" style="aspect-ratio:1600 / 811;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[CVPR26]<a href="https://www.arxiv.org/pdf/2512.00406">GreenPlanner: Practical Floorplan Layout Generation via an Energy-Aware and Function-Feasible Generative Framework</a></p>
+
+      <p>Pengyu Zeng*, <strong>Yuqin Dai</strong>*, Jun Yin*, Jing Zhong, Ziyang Han, Chaoyang Shi, ZhanXiang Jin, Maowei Jiang, Yuxing Han, Shuai Lu†</p>
+
+      <ul>
+        <li>提出了 GreenPlanner 框架：将“设计评估”与“生成”统一起来的节能住宅设计框架。它解决了现有生成方法缺乏自动评估机制、容易产生不符合现实约束（如能耗过高或空间功能缺陷）的布局的问题，实现了兼顾可持续性和空间功能合理性的自动化设计。</li>
+        <li>构建了两个关键数据集：DesignFD（设计可行性数据集）：包含带有专家验证的能耗和空间功能标签，用于学习设计约束的先验知识。GreenPD（绿色平面图数据集）：基于 DesignFD 并通过评估器筛选和修正得到的，它将用户需求与符合法规的布局配对，消除了无效样本（从 60% 降至 0%），为训练提供了高质量数据。</li>
+        <li>开发了核心模型 PDE 与 GreenFlow：PDE（实用设计评估器）：能够快速预测能耗表现和空间功能有效性，准确率超过 99%。GreenFlow 生成器：一种基于流（flow-based）的生成模型，利用 PDE 的反馈进行训练，实现了在现实约束下的可控布局生成，相比专业建筑师的设计效率提升了 87%。</li>
+      </ul>
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">AAAI 2027（已接收）</div>
+
+<a href="/images/UrbanZero_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201050%20584'%3E%3C/svg%3E" data-src="/images/UrbanZero_mainfig-1050.webp" data-srcset="/images/UrbanZero_mainfig-480.webp 480w, /images/UrbanZero_mainfig-960.webp 960w, /images/UrbanZero_mainfig-1050.webp 1050w" sizes="(max-width: 768px) 90vw, 400px" width="1050" height="584" data-observe-image="" style="aspect-ratio:1050 / 584;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/UrbanZero_mainfig-1050.webp" alt="论文配图" width="1050" height="584" style="aspect-ratio:1050 / 584;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p><strong>[AAAI27] Empowering a Self-Evolving LLM for Urban Land-Use Planning without Expert Supervision</strong></p>
+
+      <p>Chaoyang Shi*, <strong>Yuqin Dai</strong>*, Pengyu Zeng, Jun Yin, Ziyang Han, Yuchen Zhou, Shuai Lu, Yuxing Han</p>
+
+      <ul>
+        <li>将可执行城市规划定义为紧凑型 LLM 可从空间反馈中学习、无需专家标签的任务，并指出朴素自进化会受“直接生成城市级任务”和“直接求解全图”两类失败模式阻碍。</li>
+        <li>构建 UrbanBench：基于 OSM 的可执行基准，覆盖 53 个真实城市窗口和 8,834 个规划单元，通过 5 类可程序验证的空间目标实现标准化比较。</li>
+        <li>提出 UrbanZero 空间自进化框架：单一模型同时担任任务提出者与求解者，生成语义规划简报，编译为地块级任务并以 patch-wise planning 求解，再用程序验证器的结果反馈调节后续任务。</li>
+        <li>实验表明 UrbanZero 将规划能力内化到紧凑本地模型中，使基础规划器提升 25.9%，原始总分超过最强 API 参考模型，并验证 patch-wise solving 与 outcome-conditioned feedback 对城市级 LLM 规划有效。</li>
+      </ul>
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
+
+<a href="/images/PlanCraft_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201160%20672'%3E%3C/svg%3E" data-src="/images/PlanCraft_mainfig-1160.webp" data-srcset="/images/PlanCraft_mainfig-480.webp 480w, /images/PlanCraft_mainfig-960.webp 960w, /images/PlanCraft_mainfig-1160.webp 1160w" sizes="(max-width: 768px) 90vw, 400px" width="1160" height="672" data-observe-image="" style="aspect-ratio:1160 / 672;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/PlanCraft_mainfig-1160.webp" alt="论文配图" width="1160" height="672" style="aspect-ratio:1160 / 672;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[arXiv26]<a href="https://arxiv.org/pdf/2607.23491">PlanCraft: Sketch, Refine, and Furnish for Architect-Inspired Progressive 3D Residential Scene Generation</a>
+<a href="https://arxiv.org/pdf/2607.23491">[arXiv]</a></p>
+
+      <p>Pengyu Zeng*, <strong>Yuqin Dai</strong>*, Jun Yin*, Ziyang Han, Ng Cheuk Hei, Jing Zhong, Chaoyang Shi, ZhanXiang Jin, Maowei Jiang, Yuxing Han, Shuai Lu†</p>
+
+      <ul>
+        <li>识别“设计是渐进式过程”和“平面图是空间先验”两点被忽视的结构性洞察，并提出 PlanCraft：首个将不完整设计草图连接到完整带家具 3D 住宅场景的统一系统。</li>
+        <li>构建 SketchPlan 自动化数据流水线，通过回放建筑师绘图过程生成不同完成度的局部草图训练对；提出 PlanCraft-Diff 统一图像域扩散模型，结合两阶段粗到细训练与连通性候选过滤，使 FID 相比 2D 基线降低 2.6–11 倍。</li>
+        <li>设计 PlanCraft-Agent：一个扎根于 3D 场景的装配阶段，将语言模型约束生成、规则扩展与碰撞感知摆放求解器结合，并以验证过的房间边界为锚点；专家评估显示其在合理性、实用性和个性化上超过此前语言模型式 3D 系统。</li>
+      </ul>
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
+
+<a href="/images/RenoCAD_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201086%20466'%3E%3C/svg%3E" data-src="/images/RenoCAD_mainfig-1086.webp" data-srcset="/images/RenoCAD_mainfig-480.webp 480w, /images/RenoCAD_mainfig-960.webp 960w, /images/RenoCAD_mainfig-1086.webp 1086w" sizes="(max-width: 768px) 90vw, 400px" width="1086" height="466" data-observe-image="" style="aspect-ratio:1086 / 466;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/RenoCAD_mainfig-1086.webp" alt="论文配图" width="1086" height="466" style="aspect-ratio:1086 / 466;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[arXiv26][RenoCAD: Residential Floorplan Renovation via Constraint-Preserving Editable Vector Generation]</p>
+
+      <p>Pengyu Zeng*, Jun Yin*, <strong>Yuqin Dai</strong>*, Peilin Li, Ng Cheuk Hei, Han Zheng, Haoyuan Sun, Ziyang Han, Jing Zhong, Tiancheng Zeng, ZhanXiang Jin, Chaoyang Shi, Shuai Lu</p>
+
+      <ul>
+        <li>将住宅改造建模为选择性向量生成，提出区别于完整户型合成的“保留、编辑、验证”三难问题，并构建包含 10,451 个案例的 RenoCAD-DS。</li>
+        <li>提出 RenoCAD-IR，显式区分固定建筑基元与可编辑布局对象；进一步开发泄漏受控的自回归流水线，包含结构化解析、确定性固定元素合并和向量级验证。</li>
+        <li>实验揭示语法有效性与几何正确性之间存在明显差距。RenoCAD 在房间与门恢复方面显著优于直接提示的 LLM/VLM，并持续提升 CV-Bench 与 BLINK 上的平面空间推理能力。</li>
+      </ul>
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICASSP2024 Oral🥇</div>
+
+<a href="/images/mainfig_text2avatar.jpg" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20894'%3E%3C/svg%3E" data-src="/images/mainfig_text2avatar-1600.webp" data-srcset="/images/mainfig_text2avatar-480.webp 480w, /images/mainfig_text2avatar-960.webp 960w, /images/mainfig_text2avatar-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="894" data-observe-image="" style="aspect-ratio:1600 / 894;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/mainfig_text2avatar-1600.webp" alt="论文配图" width="1600" height="894" style="aspect-ratio:1600 / 894;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[ICASSP24 Oral]<a href="https://ieeexplore.ieee.org/document/10446237">Text2Avatar: Text to 3D Human Avatar Generation with Codebook-Driven Body Controllable Attribute</a></p>
+
+      <p>Chaoqun Gong*, <strong>Yuqin Dai</strong>*, Ronghui Li, Achun Bao, Jun Li, Jian Yang, Yachao Zhang, Xiu L.</p>
+      <ul>
+        <li>Text2Avatar 是第一个基于复杂耦合的输入文本提示生成逼真风格的 3D Avatar 的模型，实现了多属性可控和逼真的 3D 人头像生成。</li>
+        <li>Text2Avatar 模型基于 3D-Aware GAN(NeRF-Based), 使用 GAN-Inversion based 的方式实现文本对齐, 巧妙化解了当前文本标注的写实风格三维 Avatar 数据集缺失的问题.</li>
+        <li>提出 Multi-Modal Encoder, 能够作为插件服务于其他模型, 具有很强的可扩展性.</li>
+      </ul>
+
+    </div>
+</div>
+
+  <div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICASSP2024</div>
+
+<a href="/images/DanceControl_mainfig.jpg" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20631'%3E%3C/svg%3E" data-src="/images/DanceControl_mainfig-1600.webp" data-srcset="/images/DanceControl_mainfig-480.webp 480w, /images/DanceControl_mainfig-960.webp 960w, /images/DanceControl_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="631" data-observe-image="" style="aspect-ratio:1600 / 631;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/DanceControl_mainfig-1600.webp" alt="论文配图" width="1600" height="631" style="aspect-ratio:1600 / 631;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+      <p>[ICASSP24]<a href="https://ieeexplore.ieee.org/document/10447825">EXPLORING MULTI-MODAL CONTROL IN MUSIC-DRIVEN DANCE GENERATION</a></p>
+
+      <p>Ronghui Li*, <strong>Yuqin Dai</strong>*, Yachao Zhang, Jun Li, Jian Yang, Jie Guo, Xiu Li.</p>
+      <ul>
+        <li>提出了第一个统一的框架，能够生成高质量的舞蹈动作，并支持多模态控制，包括同时进行流派控制、语义控制和空间控制。</li>
+        <li>模型能够进行音乐跨模态舞蹈生成(Music2Dance), 基于 VQ-GPT 架构, 能够一次生成长达 16s 的舞蹈动作, 并能通过自回归的方式对生成内容进行拓展.</li>
+      </ul>
+
+    </div>
+</div>
+
+  <details>
+<summary>参与工作（9篇）</summary>
+
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICML 2026</div>
+
+<a href="/images/InteractCS_RL_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20659'%3E%3C/svg%3E" data-src="/images/InteractCS_RL_mainfig-1600.webp" data-srcset="/images/InteractCS_RL_mainfig-480.webp 480w, /images/InteractCS_RL_mainfig-960.webp 960w, /images/InteractCS_RL_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="659" data-observe-image="" style="aspect-ratio:1600 / 659;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/InteractCS_RL_mainfig-1600.webp" alt="论文配图" width="1600" height="659" style="aspect-ratio:1600 / 659;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+        <p>[ICML26]<a href="https://arxiv.org/abs/2602.22697">Reinforcing Real-world Service Agents: Balancing Utility and Cost in Task-oriented Dialogue</a></p>
+
+        <p>Ning Gao, Wei Zhang, <strong>Yuqin Dai</strong>, Ling Shi, Ziyin Wang, Yujie Wang, Wei He, Jinpeng Wang, Chaozheng Wang</p>
+        <ul>
+          <li>将任务导向对话建模为多粒度强化学习过程。</li>
+          <li>建立以用户为中心的高保真环境，支持动态策略探索。</li>
+          <li>引入CMPO算法，有效平衡用户奖励与全局成本约束。</li>
         </ul>
-      </details>
-    </section>
-
-    <section id="internship" aria-labelledby="internship-title">
-      <span id="-internship"></span>
-      <h2 id="internship-title">实习经历</h2>
-      <ul class="compact">
-        <li><strong>小红书</strong> · Red Star 人才计划，多轮购物推荐评测</li>
-        <li><strong>字节跳动</strong> · 校企合作，电商智能体工作流</li>
-        <li><strong>快手</strong> · K-Star 人才计划，推荐推理模型</li>
-        <li><strong>美团</strong> · 北斗人才计划，服务对话智能体</li>
-        <li><strong>蚂蚁集团</strong> · 智能体检索与推理</li>
-      </ul>
-    </section>
-
-    <section id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">项目</h2>
-      <div class="projects">
-        <a href="https://github.com/Da1yuqin/CARTBench">CARTBench</a>
-        <a href="https://github.com/Da1yuqin/SEAD">SEAD</a>
-        <a href="https://github.com/Da1yuqin/EviNoteRAG">EviNoteRAG</a>
-        <a href="https://github.com/Da1yuqin/TCDiff">TCDiff</a>
-        <a href="https://github.com/Da1yuqin/PaperBank">PaperBank</a>
-        <a href="https://github.com/Da1yuqin/StrongResponse">StrongResponse</a>
       </div>
-    </section>
-  </main>
-</body>
+</div> 
+
+
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">NeurIPS 2026</div>
+
+<a href="/images/Proactivity_mainfig.png" class="image-popup" aria-label="查看原图：主动式任务导向对话的用户模拟与策略优化框架">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201038%20422'%3E%3C/svg%3E" data-src="/images/Proactivity_mainfig-1038.webp" data-srcset="/images/Proactivity_mainfig-480.webp 480w, /images/Proactivity_mainfig-960.webp 960w, /images/Proactivity_mainfig-1038.webp 1038w" sizes="(max-width: 768px) 90vw, 400px" width="1038" height="422" data-observe-image="" style="aspect-ratio:1038 / 422;width:100%;height:auto;" alt="主动式任务导向对话的用户模拟与策略优化框架" loading="lazy" decoding="async" />
+<noscript><img src="/images/Proactivity_mainfig-1038.webp" alt="主动式任务导向对话的用户模拟与策略优化框架" width="1038" height="422" style="aspect-ratio:1038 / 422;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+        <p>[NeurIPS26]<a href="https://arxiv.org/abs/2605.22240">Unlocking Proactivity in Task-Oriented Dialogue</a></p>
+
+        <p>Azure Zhang, Ning Gao, <strong>Yuqin Dai</strong>, Ruiyuan Wu, Jinpeng Wang, Rena Wei Gao, Bingdong Tan, Shuzheng Gao, Zongjie Li, Chaozheng Wang</p>
+        <ul>
+          <li>构建 Cognitive User Simulator，将可观察的外在人设、隐藏的用户顾虑与逐轮意愿变化结合，为主动式任务导向对话提供训练环境。</li>
+          <li>提出非对称视角策略优化，将训练时可见的用户顾虑通过自蒸馏迁移到仅观察对话的策略，并结合状态变化分配逐轮训练信号。</li>
+          <li>在商家与骑手外呼招募两类真实业务基准上评估任务完成能力，并验证对不同用户模拟器的泛化能力。</li>
+        </ul>
+      </div>
+</div>
+
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">WWW26 Workshop</div>
+
+<a href="/images/RAMA_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20788%20593'%3E%3C/svg%3E" data-src="/images/RAMA_mainfig-788.webp" data-srcset="/images/RAMA_mainfig-480.webp 480w, /images/RAMA_mainfig-788.webp 788w" sizes="(max-width: 768px) 90vw, 400px" width="788" height="593" data-observe-image="" style="aspect-ratio:788 / 593;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/RAMA_mainfig-788.webp" alt="论文配图" width="788" height="593" style="aspect-ratio:788 / 593;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+        <p>[WWW26 Workshop]<a href="https://arxiv.org/pdf/2507.09174?">RAMA: Retrieval-Augmented Multi-Agent Framework for Misinformation Detection in Multimodal Fact-Checking</a></p>
+
+        <p><a href="https://github.com/kalendsyang/RAMA"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/kalendsyang/RAMA?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/kalendsyang/RAMA"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/kalendsyang/RAMA?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/kalendsyang/RAMA">[Github]</a></p>
+
+        <p>Shuo Yang, Zijian Yu, Zhenzhe Ying, <strong>Yuqin Dai</strong>, Guoqing Wang, Jun Lan, Jinfeng Xu, Jinze Li, Edith C.H. Ngai</p>
+        <ul>
+          <li>提出了一个多模态融合框架，将视觉特征与语言模型有效结合，实现跨模态推理与生成能力的显著提升。</li>
+          <li>引入动态注意力机制，根据上下文自适应地调整视觉与文本信息的权重，从而提升了模型在多模态任务中的鲁棒性与泛化性。</li>
+          <li>在多项多模态基准测试（如图文匹配、视觉问答等）中，该方法均取得了优于现有方法的性能表现，验证了其有效性与先进性。</li>
+        </ul>
+      </div>
+</div>
+
+
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">AAAI 2026 Oral👑</div>
+
+<a href="/images/logic_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20653'%3E%3C/svg%3E" data-src="/images/logic_mainfig-1600.webp" data-srcset="/images/logic_mainfig-480.webp 480w, /images/logic_mainfig-960.webp 960w, /images/logic_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="653" data-observe-image="" style="aspect-ratio:1600 / 653;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/logic_mainfig-1600.webp" alt="论文配图" width="1600" height="653" style="aspect-ratio:1600 / 653;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+        <p>[AAAI26]<a href="https://arxiv.org/pdf/2508.11317">Logic Unseen: Revealing the Logical Blindspots of Vision-Language Models</a></p>
+
+        <p>Yuchen Zhou, Jiayu Tang, Shuo Yang, Xiaoyan Xiao, <strong>Yuqin Dai</strong>, Wenhao Yang, Chao Gou, Xiaobo Xia, Tat-Seng Chua</p>
+        <ul>
+          <li>提出 LogicBench 基准：构建了一个涵盖 9 类逻辑关系、4 种应用场景和 2 种评测任务的综合基准，包含超过 5 万对逻辑视觉-语言样本，用于系统性评估多模态大模型的逻辑理解能力。</li>
+          <li>开展系统性诊断评测：首次系统性分析多模态大模型在逻辑推理方面的表现，揭示了其在理解复杂逻辑结构时存在的显著“逻辑盲点”和固有限制。</li>
+          <li>提出 LogicCLIP 框架：设计了一种新型训练方法，有效增强模型的逻辑敏感性。实验表明，LogicCLIP 在多个领域显著提升逻辑理解能力的同时，还保持甚至超越了在标准视觉-语言基准上的表现。</li>
+        </ul>
+      </div>
+</div>
+
+
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">EMNLP 2025</div>
+
+<a href="/images/card_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20965'%3E%3C/svg%3E" data-src="/images/card_mainfig-1600.webp" data-srcset="/images/card_mainfig-480.webp 480w, /images/card_mainfig-960.webp 960w, /images/card_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="965" data-observe-image="" style="aspect-ratio:1600 / 965;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/card_mainfig-1600.webp" alt="论文配图" width="1600" height="965" style="aspect-ratio:1600 / 965;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+        <p>[EMNLP25]<a href="https://aclanthology.org/2025.emnlp-main.473.pdf">Card: Cross-modal agent framework for generative and editable residential design</a></p>
+
+        <p>Pengyu Zeng, Jun Yin, Miao Zhang, <strong>Yuqin Dai</strong>, Jizhizi Li, ZhanXiang Jin, Shuai Lu</p>
+        <ul>
+          <li>提出 CARD 跨模态住宅设计框架，可从自然语言生成并编辑住宅布局。</li>
+          <li>设计 CMI-P 跨模态空间表示与 Text2FloorEdit 生成模型，实现标准化与可迭代设计。</li>
+          <li>构建包含规范审查、需求验证与 3D 可视化的多代理系统，支持普通用户无专业背景进行住宅设计。</li>
+        </ul>
+      </div>
+</div>
+
+
+
+
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">ACM MM 2025 Oral👑</div>
+
+<a href="/images/MERD14_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20729'%3E%3C/svg%3E" data-src="/images/MERD14_mainfig-1600.webp" data-srcset="/images/MERD14_mainfig-480.webp 480w, /images/MERD14_mainfig-960.webp 960w, /images/MERD14_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="729" data-observe-image="" style="aspect-ratio:1600 / 729;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/MERD14_mainfig-1600.webp" alt="论文配图" width="1600" height="729" style="aspect-ratio:1600 / 729;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+        <p>[ACM MM25]<a href="https://dl.acm.org/doi/pdf/10.1145/3746027.3754949">MRED-14: A Benchmark for Low-Energy Residential Floor Plan Generation with 14 Flexible Inputs</a></p>
+
+        <p>Pengyu Zeng, Jun Yin, Haoyuan Sun, <strong>Yuqin Dai</strong>, Maowei Jiang, Miao Zhang, Shuai Lu</p>
+        <ul>
+          <li>构建首个包含14种输入类型的多模态住宅能耗数据集 MRED-14。</li>
+          <li>提出可灵活适配多输入的低能耗户型生成模型 LER-net。</li>
+          <li>实验验证模型能降低户型能耗并优于现有方法，具有实际设计可行性。</li>
+        </ul>
+      </div>
+</div>
+
+
+
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">ACMMM25 Datasets</div>
+
+<a href="/images/realfactbentch_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201264%20506'%3E%3C/svg%3E" data-src="/images/realfactbentch_mainfig-1264.webp" data-srcset="/images/realfactbentch_mainfig-480.webp 480w, /images/realfactbentch_mainfig-960.webp 960w, /images/realfactbentch_mainfig-1264.webp 1264w" sizes="(max-width: 768px) 90vw, 400px" width="1264" height="506" data-observe-image="" style="aspect-ratio:1264 / 506;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/realfactbentch_mainfig-1264.webp" alt="论文配图" width="1264" height="506" style="aspect-ratio:1264 / 506;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+        <p>[ACMMM25 Datasets]<a href="https://arxiv.org/pdf/2506.12538">RealFactBench: A Benchmark for Evaluating Large Language Models in Real-World Fact-Checking</a></p>
+
+        <p><a href="https://github.com/kalendsyang/RealFactBench"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/kalendsyang/RealFactBench?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/Dkalendsyang/RealFactBench"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/kalendsyang/RealFactBench?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/kalendsyang/RealFactBench">[Github]</a></p>
+
+        <p>Shuo Yang, <strong>Yuqin Dai</strong>, Guoqing Wang, Xinran Zheng, Jinfeng Xu, Jinze Li, Zhenzhe Ying, Weiqiang Wang, Edith CH Ngai.</p>
+        <ul>
+          <li>我们提出 RealFactBench 基准测试集：构建了一个涵盖知识验证、谣言检测和事件核查等多种真实世界任务的综合性基准，用于评估大语言模型（LLMs）和多模态大模型（MLLMs）的事实核查能力。</li>
+          <li>引入新的评估指标 Unknown Rate (UnR)：该指标用于更细致地衡量模型在不确定性处理方面的表现，帮助评估模型在保守性与自信程度之间的平衡。</li>
+          <li>开展大规模实证研究：在7个典型LLMs和4个MLLMs上进行了系统评估，揭示了当前模型在事实核查任务中的局限性，并为后续研究提供了有价值的洞察。</li>
+        </ul>
+      </div>
+</div>
+
+
+
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">TPAMI 2025</div>
+
+<a href="/images/hvsurvey_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20931'%3E%3C/svg%3E" data-src="/images/hvsurvey_mainfig-1600.webp" data-srcset="/images/hvsurvey_mainfig-480.webp 480w, /images/hvsurvey_mainfig-960.webp 960w, /images/hvsurvey_mainfig-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 400px" width="1600" height="931" data-observe-image="" style="aspect-ratio:1600 / 931;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/hvsurvey_mainfig-1600.webp" alt="论文配图" width="1600" height="931" style="aspect-ratio:1600 / 931;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+        <p>[TPAMI25]<a href="https://www.techrxiv.org/users/836049/articles/1228135-human-motion-video-generation-a-survey">Human Motion Video Generation: A Survey</a></p>
+
+        <p><a href="https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation?tab=readme-ov-file"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/Winn1y/Awesome-Human-Motion-Video-Generation?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation?tab=readme-ov-file"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/Winn1y/Awesome-Human-Motion-Video-Generation?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation?tab=readme-ov-file">[Github]</a> <a href="https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation?tab=readme-ov-file">[Project Page]</a></p>
+
+        <p>Haiwei Xue,Xiangyang Luo,Zhanghao Hu,Xin Zhang,Xunzhi Xiang,<strong>Yuqin Dai</strong>,Jianzhuang Liu,Zhensong Zhang,Minglei Li,Jian Yang,Fei Ma,Zhiyong Wu,Changpeng Yang,Zonghong Dai,Fei Richard Yu.</p>
+        <ul>
+          <li>数字人视频生成领域综述.</li>
+          <li>总结了超过300篇最新数字人视频生成了领域相关文献的内容.</li>
+          <li>总结了现有数字人视频生成领域范式.</li>
+        </ul>
+
+      </div>
+</div>
+
+
+
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">ACL25 Oral🥇, SAC Highlights⭐</div>
+
+<a href="/images/FloorPlan-LLaMa_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20930%20730'%3E%3C/svg%3E" data-src="/images/FloorPlan-LLaMa_mainfig-930.webp" data-srcset="/images/FloorPlan-LLaMa_mainfig-480.webp 480w, /images/FloorPlan-LLaMa_mainfig-930.webp 930w" sizes="(max-width: 768px) 90vw, 400px" width="930" height="730" data-observe-image="" style="aspect-ratio:930 / 730;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/FloorPlan-LLaMa_mainfig-930.webp" alt="论文配图" width="930" height="730" style="aspect-ratio:930 / 730;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+        <p>[ACL25 Oral]<a href="https://aclanthology.org/2025.acl-long.331/">FloorPlan-LLaMa: Aligning Architects’ Feedback and Domain Knowledge in Architectural Floor Plan Generation</a></p>
+
+        <p><a href="https://github.com/TsinghuaJunYin/FloorPlan-LLaMa"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/TsinghuaJunYin/FloorPlan-LLaMa?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/TsinghuaJunYin/FloorPlan-LLaMa"><img loading="lazy" decoding="async" src="https://img.shields.io/github/forks/TsinghuaJunYin/FloorPlan-LLaMa?style=social" alt="GitHub Forks" /></a>
+<a href="https://github.com/TsinghuaJunYin/FloorPlan-LLaMa">[Github]</a> 
+<a href="https://mp.weixin.qq.com/s/bmfeBXVqOn4e6NvQOdkklw">[新智元]</a></p>
+
+        <p>Jun Yin, Pengyu Zeng, Haoyuan Sun, <strong>Yuqin Dai</strong>, Han Zheng, Miao Zhang, Yachao Zhang, Shuai Lu</p>
+        <ul>
+          <li>提出了ArchiMetricsNet数据集与FloorPlan-MPS评价模型：首次构建了一个包含功能性、流线性和整体性评估得分的楼面图数据集，并配有详细的文本分析，用以更贴近建筑专业知识地评估生成结果。</li>
+          <li>开发了FloorPlan-LLaMa生成模型并引入RLHF机制：设计了基于自回归框架的楼面图生成模型FloorPlan-LLaMa，并通过引入FloorPlan-MPS作为奖励模型，借助人类反馈强化学习（RLHF）机制使模型更符合建筑师的专业偏好。</li>
+          <li>实验证明方法优于现有基线并获专业认可：在文本条件和类别条件的生成任务中均优于现有基线模型，且经专业建筑师验证，其生成结果更为合理，契合人类设计偏好。</li>
+        </ul>
+      </div>
+</div>
+
+
+
+</details>
+
+  <!-- 
+## 中文论文
+[基于Encoder-Decoder注意力网络的异常驾驶行为在线识别方法](http://bzxb.cqut.edu.cn/paperinfo.aspx?paperid=11163)，兵器装备工程学报2023(核心期刊) 
+- 唐坤(指导老师)，__戴语琴__，徐永能，郭唐仪，邵飞
+- 我们提出了一个实时监控驾驶员异常驾驶行为的框架。与现有依赖大量昂贵高精度传感器的方法不同，我们只使用手机数据进行异常驾驶行为检测，使我们的方法更加实用。
+
+[转动惯量平行轴定理验证实验的改进方案](https://dxwl.bnu.edu.cn/CN/10.16854%20/j.cnki.1000-0712.190392)，大学物理2020(核心期刊)
+- 闫敏，__戴语琴__，袁俊，王晓雄
+- 我们找到了一种比目前的教学方法更准确的方法，可以显着减少实验中测量刚体转动惯量时引入的误差量。这将有助于大学生更有效地进行实验，更好地理解实验原理。
+
+
+
+## 专利
+- 唐坤， 杨力， __戴语琴__，郭唐仪，徐永能. [基于编码器-解码器注意力网络和LSTM的异常驾驶在线识别方法](https://xueshu.baidu.com/usercenter/paper/show?paperid=180r0c70ap6800w0hu2t0jn0je340821#:~:text=%E5%BC%82%E5%B8%B8%E9%A9%BE%E9%A9%B6%E8%A1%8C%E4%B8%BA%E6%98%AF%E8%BD%A6%E8%BE%86%E5%AE%89%E5%85%A8%E8%BF%90%E8%A1%8C%E7%9A%84%E9%87%8D%E5%A4%A7%E5%A8%81%E8%83%81%2C%E5%85%B6%E5%AF%B9%E4%BA%BA%E5%91%98%E4%B8%8E%E7%89%A9%E8%B5%84%E7%9A%84%E5%AE%89%E5%85%A8%E9%AB%98%E6%95%88%E6%8A%95%E9%80%81%E9%80%A0%E6%88%90%E4%B8%A5%E9%87%8D%E5%8D%B1%E5%AE%B3.%E4%BB%A5%E4%BD%8E%E6%88%90%E6%9C%AC%E9%9D%9E%E6%8E%A5%E8%A7%A6%E5%BC%8F%E7%9A%84%E6%89%8B%E6%9C%BA%E5%A4%9A%E4%BC%A0%E6%84%9F%E5%99%A8%E6%95%B0%E6%8D%AE%E4%B8%BA%E5%9F%BA%E7%A1%80%2C%E9%80%9A%E8%BF%87%E5%AF%B9%E9%A9%BE%E9%A9%B6%E8%A1%8C%E4%B8%BA%E7%89%B9%E6%80%A7%E8%BF%9B%E8%A1%8C%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%2C%E6%8F%90%E5%87%BA%E4%B8%80%E7%A7%8D%E8%9E%8D%E5%90%88Encoder-Decoder%E6%B7%B1%E5%BA%A6%E7%BD%91%E7%BB%9C%E4%B8%8EAt-tention%E6%9C%BA%E5%88%B6%E7%9A%84%E5%BC%82%E5%B8%B8%E9%A9%BE%E9%A9%B6%E8%A1%8C%E4%B8%BA%E7%9A%84%E5%9C%A8%E7%BA%BF%E8%AF%86%E5%88%AB%E6%96%B9%E6%B3%95.%E8%AF%A5%E6%96%B9%E6%B3%95%E7%94%B1%E5%9F%BA%E4%BA%8ELSTM%20%28long%20short-term%20memory%29%E7%9A%84Encoder-Decoder%2CAt-tention%E6%9C%BA%E5%88%B6%E4%B8%8E%E5%9F%BA%E4%BA%8ESVM%20%28support%20vector,machine%29%E7%9A%84%E5%88%86%E7%B1%BB%E5%99%A83%20%E4%B8%AA%E6%A8%A1%E5%9D%97%E6%9E%84%E6%88%90.%E8%AF%A5%E7%B3%BB%E7%BB%9F%E8%AF%86%E5%88%AB%E6%96%B9%E6%B3%95%E5%8C%85%E6%8B%AC%3A%E8%BE%93%E5%85%A5%E7%BC%96%E7%A0%81%2C%E6%B3%A8%E6%84%8F%E5%8A%9B%E5%AD%A6%E4%B9%A0%2C%E7%89%B9%E5%BE%81%E8%A7%A3%E7%A0%81%2C%E5%BA%8F%E5%88%97%E9%87%8D%E6%9E%84%2C%E6%AE%8B%E5%B7%AE%E8%AE%A1%E7%AE%97%E4%B8%8E%E9%A9%BE%E9%A9%B6%E8%A1%8C%E4%B8%BA%E5%88%86%E7%B1%BB%E7%AD%896%20%E4%B8%AA%E6%AD%A5%E9%AA%A4.%E8%AF%A5%E6%8A%80%E6%9C%AF%E6%96%B9%E6%B3%95%E5%88%A9%E7%94%A8%E8%87%AA%E7%84%B6%E9%A9%BE%E9%A9%B6%E6%9D%A1%E4%BB%B6%E4%B8%8B%E6%89%80%E9%87%87%E9%9B%86%E7%9A%84%E6%89%8B%E6%9C%BA%E4%BC%A0%E6%84%9F%E5%99%A8%E6%95%B0%E6%8D%AE%E8%BF%9B%E8%A1%8C%E5%AE%9E%E9%AA%8C.%E5%AE%9E%E9%AA%8C%E7%BB%93%E6%9E%9C%E8%A1%A8%E6%98%8E%3A%E2%91%A0%20%E6%89%8B%E6%9C%BA%E5%A4%9A%E4%BC%A0%E6%84%9F%E5%99%A8%E6%95%B0%E6%8D%AE%E8%9E%8D%E5%90%88%E6%96%B9%E6%B3%95%E5%AF%B9%E9%A9%BE%E9%A9%B6%E8%A1%8C%E4%B8%BA%E8%AF%86%E5%88%AB%E5%85%B7%E5%A4%87%E6%9C%89%E6%95%88%E6%80%A7%3B%E2%91%A1%20%E5%BC%82%E5%B8%B8%E9%A9%BE%E9%A9%B6%E8%A1%8C%E4%B8%BA%E5%BF%85%E7%84%B6%E4%BC%9A%E9%80%A0%E6%88%90%E6%95%B0%E6%8D%AE%E5%BC%82%E5%B8%B8%E6%B3%A2%E5%8A%A8%3B%E2%91%A2%20Attention%E6%9C%BA%E5%88%B6%E6%9C%89%E5%8A%A9%E4%BA%8E%E6%8F%90%E5%8D%87%E6%A8%A1%E5%9E%8B%E5%AD%A6%E4%B9%A0%E6%95%88%E6%9E%9C%2C%E5%AF%B9%E6%89%80%E6%8F%90%E5%87%BA%E6%A8%A1%E5%9E%8B%E7%9A%84%E8%AF%86%E5%88%AB%E5%87%86%E7%A1%AE%E7%8E%87F1-score%E4%B8%BA0.717%2C%E4%B8%8E%E7%BB%8F%E5%85%B8%E5%90%8C%E7%B1%BB%E6%A8%A1%E5%9E%8B%E6%AF%94%E8%BE%83%2C%E5%87%86%E7%A1%AE%E7%8E%87%E5%BE%97%E5%88%B0%E6%98%BE%E8%91%97%E6%8F%90%E5%8D%87%3B%E2%91%A3%E5%AF%B9%E4%BA%8E%E6%B1%BD%E8%BD%A6%E5%BC%82%E5%B8%B8%E9%A9%BE%E9%A9%B6%E8%A1%8C%E4%B8%BA%E6%9D%A5%E8%AF%B4%2CSVM%E6%AF%94Logistic%E4%B8%8E%E9%9A%8F%E6%9C%BA%E6%A3%AE%E6%9E%97%E7%AE%97%E6%B3%95%E5%85%B7%E6%9C%89%E6%9B%B4%E4%BC%98%E8%B6%8A%E7%9A%84%E8%AF%86%E5%88%AB%E6%95%88%E6%9E%9C.). 申请编号（专利号）：CN202111675120.8 应用日期：2021-12-31), Pengfei Wei, Lingdong Kong, Xinghua Qu, **Yi Ren**, et al.
+-->
+
+  <p><span class="anchor" id="professional-services"></span></p>
+
+  <h1 id="professional-services">🏛️ Professional Services</h1>
+
+  <p>Student Reviewer:</p>
+  <ul>
+    <li>AAAI 2026, AAAI 2027</li>
+    <li>ICLR 2026, ICLR 2027</li>
+    <li>NeurIPS 2026</li>
+    <li>ACL 2026</li>
+    <li>EMNLP 2026</li>
+    <li>Pattern Recognition (PR)</li>
+    <li>NeuroComputing</li>
+  </ul>
+
+  <details id="-skills">
+<summary><strong>🏋️ Skills</strong></summary>
+<div>
+
+      <h2 id="section-4">英语能力</h2>
+      <ul>
+        <li>
+          <font color="#9bbb59">IELTS 7.0</font>
+          <p>in 2019, 2020.</p>
+        </li>
+        <li>
+          <font color="#9bbb59">CET6 575</font>
+          <p>in 2020.</p>
+        </li>
+        <li>
+          <font color="#9bbb59">CET4 623</font>
+          <p>in 2019.</p>
+        </li>
+      </ul>
+
+      <h2 id="section-5">社交技能</h2>
+      <p>🏓一点业余乒乓球&gt;🎤卡拉永远ok&gt;👥TRPG»🏸喜欢(站桩输出的)双打羽毛球</p>
+
+    </div>
+</details>
+
+</div>
+
+          </section>
+        </div>
+      </article>
+    </div>
+
+    <noscript><style>img[data-observe-image] { display: none; }</style></noscript>
+<style>
+  .day-image-frame { position: relative; }
+  span.day-image-frame { display: inline-block; max-width: 100%; vertical-align: middle; line-height: 0; }
+  span.day-image-frame > img { vertical-align: middle; }
+  .day-image-managed { transition: opacity .24s ease; }
+  img.day-image-loading { opacity: 0; }
+  .day-image-pending::before, .day-image-failed::before, .day-image-failed::after { content: ''; position: absolute; pointer-events: none; z-index: 1; }
+  .day-image-pending::before, .day-image-failed::before { inset: 0; border-radius: inherit; background: #f8f6ef; }
+  .day-image-failed::after { content: '图片暂未加载'; inset: 0; display: flex; align-items: center; justify-content: center; color: #87877b; font: 12px/1.6 sans-serif; }
+  .day-image-loader { position: absolute; inset: 0; z-index: 2; display: none; align-items: center; justify-content: center; overflow: hidden; border-radius: inherit; pointer-events: none; }
+  .day-image-pending > .day-image-loader { display: flex; }
+  .day-image-runner { width: 120px; max-width: 82%; display: flex; flex-direction: column; align-items: center; line-height: 1; }
+  .day-image-dog { display: block; width: 84px; max-width: 100%; aspect-ratio: 1; margin-bottom: -4px; background: url("/images/loading-beagle-run.webp") 0% 0% / 200% 200% no-repeat; }
+  .day-image-treadmill { position: relative; width: 100px; max-width: 100%; height: 6px; box-sizing: border-box; overflow: hidden; border: 1px solid #93684c; border-radius: 99px; background: #fff0d6; }
+  .day-image-treadmill::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(110deg, #f0c48f 0 8px, #fff0d6 8px 16px); background-size: 33px 100%; }
+  .day-image-treadmill::after { content: ''; position: absolute; top: 0; bottom: 0; width: 38%; border-radius: inherit; background: linear-gradient(90deg, #9b5f34, #e99a45, #f7cf89); }
+  .day-image-runner::after { content: 'loading'; margin-top: 7px; color: #805e48; font: 10px/1 Georgia, serif; letter-spacing: .15em; }
+  .day-image-pending .day-image-treadmill::before { animation: day-treadmill-belt 1s linear infinite; }
+  .day-image-pending .day-image-treadmill::after { animation: day-treadmill-progress 2.2s ease-in-out infinite; }
+  .day-image-pending .day-image-dog { animation: day-dog-run .7s step-end infinite, day-dog-bob .35s ease-in-out infinite; }
+  @keyframes day-treadmill-belt { to { background-position: -33px 0; } }
+  @keyframes day-treadmill-progress { from { left: -38%; } to { left: 100%; } }
+  @keyframes day-dog-run {
+    0%, 100% { background-position: 0% 0%; }
+    25% { background-position: 100% 0%; }
+    50% { background-position: 0% 100%; }
+    75% { background-position: 100% 100%; }
+  }
+  @keyframes day-dog-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1px); } }
+  @media (prefers-reduced-motion: reduce) {
+    .day-image-pending .day-image-treadmill::before, .day-image-pending .day-image-treadmill::after,
+    .day-image-pending .day-image-dog { animation: none; background-position: 0% 0%; }
+    .day-image-pending .day-image-treadmill::after { left: 32%; }
+    .day-image-managed { transition: none; }
+  }
+</style>
+<script>
+  (function () {
+    function setup() {
+      var states = new WeakMap();
+      function frameFor(image) {
+        // Keep the existing cropped cover/art frames so their layout stays intact.
+        var frame = image.closest('.az-post__cover, .az-blog__avatar, .az-blog__art--original');
+        if (!frame) {
+          var node = image.closest('picture') || image;
+          frame = document.createElement('span');
+          node.parentNode.insertBefore(frame, node);
+          frame.appendChild(node);
+          frame.style.borderRadius = getComputedStyle(image).borderRadius;
+          // Give percentage-sized images a containing width before their bytes arrive.
+          var width = image.getAttribute('width');
+          if (width) frame.style.width = width + 'px';
+          if (image.classList.contains('az-post__title-image')) frame.style.width = 'min(360px, 100%)';
+          else if (image.classList.contains('day-post-title-image')) frame.style.width = 'min(540px, 100%)';
+        }
+        frame.classList.add('day-image-frame');
+        return frame;
+      }
+      function loaderFor(frame) {
+        // A CSS background and label keep annotation text offsets unchanged.
+        var loader = document.createElement('span');
+        loader.className = 'day-image-loader';
+        loader.setAttribute('aria-hidden', 'true');
+        loader.innerHTML = '<span class="day-image-runner"><span class="day-image-dog"></span><span class="day-image-treadmill"></span></span>';
+        frame.appendChild(loader);
+      }
+      function begin(image) {
+        var state = states.get(image);
+        if (!state.frame) { state.frame = frameFor(image); loaderFor(state.frame); }
+        state.version++;
+        state.frame.classList.remove('day-image-failed');
+        state.frame.classList.add('day-image-pending');
+        image.classList.add('day-image-managed', 'day-image-loading');
+        image.setAttribute('aria-busy', 'true');
+      }
+      function finish(image, success) {
+        // An observed image may still be showing its transparent SVG placeholder.
+        if (image.hasAttribute('data-src') || !image.getAttribute('src')) return;
+        var state = states.get(image), version = state.version;
+        var decoded = success && image.decode ? image.decode().catch(function () {}) : Promise.resolve();
+        decoded.then(function () {
+          if (state.version !== version || !state.frame) return;
+          state.frame.classList.remove('day-image-pending');
+          state.frame.classList.toggle('day-image-failed', !success);
+          image.classList.toggle('day-image-loading', !success);
+          image.removeAttribute('aria-busy');
+        });
+      }
+      function inspect(image) {
+        if (image.hasAttribute('data-src') || !image.getAttribute('src')) return;
+        if (image.complete) finish(image, image.naturalWidth > 0);
+      }
+      var observer = 'IntersectionObserver' in window ? new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { load(entry.target); observer.unobserve(entry.target); }
+        });
+      }, {rootMargin: '400px 0px'}) : null;
+      function load(image) {
+        if (image.dataset.srcset) image.srcset = image.dataset.srcset;
+        image.src = image.dataset.src;
+        image.removeAttribute('data-src');
+        image.removeAttribute('data-srcset');
+      }
+      function prepare(image) {
+        if (states.has(image)) return;
+        states.set(image, {frame: null, version: 0});
+        image.addEventListener('load', function () { finish(image, true); });
+        image.addEventListener('error', function () { finish(image, false); });
+        // Cached images are already visible; avoid a needless loading flash.
+        if (!image.hasAttribute('data-src') && image.complete && image.naturalWidth > 0) return;
+        begin(image); inspect(image);
+        if (image.hasAttribute('data-observe-image') && image.dataset.src) {
+          if (observer) observer.observe(image); else load(image);
+        }
+      }
+      document.querySelectorAll('#main img, .sidebar img').forEach(prepare);
+      // Paging, category switching, and later content can start new image requests.
+      new MutationObserver(function (records) {
+        records.forEach(function (record) {
+          if (record.type === 'attributes' && states.has(record.target)) {
+            begin(record.target); inspect(record.target);
+          } else if (record.type === 'childList') {
+            record.addedNodes.forEach(function (node) {
+              if (node.nodeType !== 1) return;
+              if (node.matches('img') && node.closest('#main, .sidebar')) prepare(node);
+              node.querySelectorAll('img').forEach(function (image) { if (image.closest('#main, .sidebar')) prepare(image); });
+            });
+          }
+        });
+      }).observe(document.getElementById('main') || document.body, {subtree: true, childList: true, attributes: true, attributeFilter: ['src', 'srcset']});
+    }
+    if (document.getElementById('main')) setup();
+    else document.addEventListener('DOMContentLoaded', setup, {once: true});
+  }());
+</script>
+
+<script src="/assets/js/main.min.js"></script>
+
+
+<aside class="beagle" aria-label="Day 09，你的小狗伴侣" hidden>
+  <div class="beagle__bubble" id="beagle-message" hidden>
+    <div class="beagle__header"><span><span data-day-name>Day 09</span> <span class="beagle__mood" aria-hidden="true">🐾</span></span><button class="beagle__close" type="button" aria-label="收起对话">×</button></div>
+    <p class="beagle__words" role="status" aria-live="polite"></p>
+  </div>
+  <button class="beagle__dog" type="button" aria-label="摸摸 Day 09" aria-controls="beagle-message" aria-expanded="false" title="Day 09 🐾"><span class="beagle__sprite" aria-hidden="true"></span></button>
+</aside>
+
+<style>
+  .beagle { position: fixed; right: 20px; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 1000; width: 132px; color: #493329; font-family: inherit; }
+  .beagle [hidden], .beagle[hidden] { display: none !important; }
+  .beagle button { font-family: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .beagle button:focus-visible { outline: 3px solid #aa6331; outline-offset: 4px; }
+  .beagle__dog { display: block; width: 132px; height: 132px; padding: 0; border: 0; background: transparent; touch-action: manipulation; }
+  .beagle__sprite { display: block; width: 100%; height: 100%; background: url('/images/beagle-sprites-792.webp') 0 0 / 300% 100% no-repeat; transform-origin: 50% 90%; transition: transform .15s; animation: beagle-breathe 5s ease-in-out infinite; filter: drop-shadow(0 4px 3px rgba(66, 39, 23, .12)); }
+  .beagle.is-speaking .beagle__sprite { animation: beagle-hop .6s ease-in-out; }
+  .beagle__dog:hover .beagle__sprite { transform: rotate(-5deg); }
+  .beagle__bubble { position: absolute; right: 0; bottom: 146px; width: min(278px, calc(100vw - 32px)); box-sizing: border-box; padding: 14px 16px 12px; border: 1px solid #e5c5a4; border-radius: 18px 18px 6px 18px; background: #fffaf2; box-shadow: 0 8px 26px rgba(88, 59, 33, .12); animation: beagle-hello .2s ease-out; }
+  .beagle__bubble:after { content: ''; position: absolute; right: 46px; bottom: -7px; width: 12px; height: 12px; background: #fffaf2; border-right: 1px solid #e5c5a4; border-bottom: 1px solid #e5c5a4; transform: rotate(45deg); }
+  .beagle__header { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 11px; letter-spacing: .03em; color: #9a7151; }
+  .beagle__close { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; margin: -6px -8px -4px 0; border: 0; background: transparent; color: #9a7151; font-size: 21px; line-height: 1; }
+  .beagle .beagle__words { margin: 9px 0 0; font-size: 14px; line-height: 1.7; color: #493329; overflow-wrap: anywhere; }
+  @keyframes beagle-breathe { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-3px) rotate(1deg); } }
+  @keyframes beagle-hop { 0%, 100% { transform: translateY(0); } 35% { transform: translateY(-10px) rotate(-5deg); } 65% { transform: translateY(-3px) rotate(4deg); } }
+  @keyframes beagle-hello { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .beagle { right: 12px; width: 88px; } .beagle__dog { width: 88px; height: 88px; } .beagle__bubble { bottom: 102px; width: min(260px, calc(100vw - 24px)); } .beagle__bubble:after { right: 31px; } }
+  @media (prefers-reduced-motion: reduce) { .beagle__sprite, .beagle.is-speaking .beagle__sprite, .beagle__bubble { animation: none; } }
+</style>
+
+<script>
+  (function () {
+    var pet = document.querySelector('.beagle');
+    var bubble = pet.querySelector('.beagle__bubble');
+    var dog = pet.querySelector('.beagle__dog');
+    var words = pet.querySelector('.beagle__words');
+    var hideTimer, hopTimer;
+    var dateFormatter = new Intl.DateTimeFormat('en', { timeZone: 'Asia/Shanghai', day: '2-digit' });
+    function updateName() {
+      var name = 'Day ' + dateFormatter.format(new Date());
+      pet.querySelectorAll('[data-day-name]').forEach(function (label) { label.textContent = name; });
+      pet.setAttribute('aria-label', name + '，你的小狗伴侣');
+      dog.setAttribute('aria-label', '摸摸 ' + name);
+      dog.title = name + ' 🐾';
+    }
+    function closeBubble() {
+      bubble.hidden = true;
+      dog.setAttribute('aria-expanded', 'false');
+      clearTimeout(hideTimer);
+    }
+    dog.addEventListener('click', function () {
+      updateName();
+      words.textContent = '我不会说话，谢谢';
+      bubble.hidden = false;
+      dog.setAttribute('aria-expanded', 'true');
+      pet.classList.remove('is-speaking');
+      void pet.offsetWidth;
+      pet.classList.add('is-speaking');
+      clearTimeout(hopTimer);
+      hopTimer = setTimeout(function () { pet.classList.remove('is-speaking'); }, 650);
+      clearTimeout(hideTimer);
+      hideTimer = setTimeout(closeBubble, 9000);
+    });
+    pet.querySelector('.beagle__close').addEventListener('click', function () {
+      closeBubble();
+      dog.focus();
+    });
+    pet.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') { closeBubble(); dog.focus(); }
+    });
+    updateName();
+    document.addEventListener('visibilitychange', updateName);
+    setInterval(updateName, 60000);
+    pet.hidden = false;
+  })();
+</script>
+
+
+
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PRZP1TVEV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', "G-PRZP1TVEV");
+</script>
+
+
+
+<script>
+    $(document).ready(function () {
+        
+        var gsDataBaseUrl = 'https://cdn.jsdelivr.net/gh/Da1yuqin/Da1yuqin.github.io@'
+        
+        $.getJSON(gsDataBaseUrl + "google-scholar-stats/gs_data.json", function (data) {
+            // var totalCitation = data['citedby']
+            // document.getElementById('total_cit').innerHTML = totalCitation;
+            var citationEles = document.getElementsByClassName('show_paper_citations')
+            Array.prototype.forEach.call(citationEles, element => {
+                var paperId = element.getAttribute('data')
+                var numCitations = data['publications'][paperId]['num_citations']
+                element.innerHTML = '| Citations: ' + numCitations;
+            });
+        });
+    })
+</script>
+
+
+  </body>
 </html>
