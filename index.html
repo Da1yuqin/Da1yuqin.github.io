@@ -49,7 +49,7 @@
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="/assets/css/main.css?v=1796804938">
+<link rel="stylesheet" href="/assets/css/main.css?v=1796805631">
 
 <meta http-equiv="cleartype" content="on">
 <base target="_blank">
@@ -612,7 +612,7 @@
   <h2 id="section-3">一作/共一论文（17）</h2>
 
   <details id="agentic--" open="">
-<summary><strong>Agentic（客服 + 电商）（3）</strong></summary>
+<summary><strong>Agentic（客服 + 电商 + 城市规划）（4）</strong></summary>
 <div>
 
       <div class="paper-box"><div class="paper-box-image"><div><div class="badge">arXiv 2026</div>
@@ -679,6 +679,27 @@
             <li>发现模型存在”执行鸿沟”与”共情韧性”：能识别意图但执行错误，对抗下仍礼貌。</li>
           </ul>
 
+        </div>
+</div>
+
+      <div class="paper-box"><div class="paper-box-image"><div><div class="badge">AAAI 2027（已接收）</div>
+
+<a href="/images/UrbanZero_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201050%20584'%3E%3C/svg%3E" data-src="/images/UrbanZero_mainfig-1050.webp" data-srcset="/images/UrbanZero_mainfig-480.webp 480w, /images/UrbanZero_mainfig-960.webp 960w, /images/UrbanZero_mainfig-1050.webp 1050w" sizes="(max-width: 768px) 90vw, 400px" width="1050" height="584" data-observe-image="" style="aspect-ratio:1050 / 584;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
+<noscript><img src="/images/UrbanZero_mainfig-1050.webp" alt="论文配图" width="1050" height="584" style="aspect-ratio:1050 / 584;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
+</a>
+</div></div>
+<div class="paper-box-text">
+          <p><strong>[AAAI27] Empowering a Self-Evolving LLM for Urban Land-Use Planning without Expert Supervision</strong></p>
+
+          <p>Chaoyang Shi*, <strong>Yuqin Dai</strong>*, Pengyu Zeng, Jun Yin, Ziyang Han, Yuchen Zhou, Shuai Lu, Yuxing Han</p>
+
+          <ul>
+            <li>将可执行城市规划定义为紧凑型 LLM 可从空间反馈中学习、无需专家标签的任务，并指出朴素自进化会受“直接生成城市级任务”和“直接求解全图”两类失败模式阻碍。</li>
+            <li>构建 UrbanBench：基于 OSM 的可执行基准，覆盖 53 个真实城市窗口和 8,834 个规划单元，通过 5 类可程序验证的空间目标实现标准化比较。</li>
+            <li>提出 UrbanZero 空间自进化框架：单一模型同时担任任务提出者与求解者，生成语义规划简报，编译为地块级任务并以 patch-wise planning 求解，再用程序验证器的结果反馈调节后续任务。</li>
+            <li>实验表明 UrbanZero 将规划能力内化到紧凑本地模型中，使基础规划器提升 25.9%，原始总分超过最强 API 参考模型，并验证 patch-wise solving 与 outcome-conditioned feedback 对城市级 LLM 规划有效。</li>
+          </ul>
         </div>
 </div>
 
@@ -796,7 +817,7 @@
 </details>
 
   <details id="cv" open="">
-<summary><strong>CV（9）</strong></summary>
+<summary><strong>CV（8）</strong></summary>
 <div>
 
       <details id="fmri-视觉解码" open="">
@@ -907,7 +928,7 @@
 </details>
 
       <details id="section-5" open="">
-<summary><strong>图像生成与空间设计（5）</strong></summary>
+<summary><strong>图像生成与空间设计（4）</strong></summary>
 <div>
 
           <div class="paper-box"><div class="paper-box-image"><div><div class="badge">CVPR 2026</div>
@@ -926,27 +947,6 @@
                 <li>提出了 GreenPlanner 框架：将“设计评估”与“生成”统一起来的节能住宅设计框架。它解决了现有生成方法缺乏自动评估机制、容易产生不符合现实约束（如能耗过高或空间功能缺陷）的布局的问题，实现了兼顾可持续性和空间功能合理性的自动化设计。</li>
                 <li>构建了两个关键数据集：DesignFD（设计可行性数据集）：包含带有专家验证的能耗和空间功能标签，用于学习设计约束的先验知识。GreenPD（绿色平面图数据集）：基于 DesignFD 并通过评估器筛选和修正得到的，它将用户需求与符合法规的布局配对，消除了无效样本（从 60% 降至 0%），为训练提供了高质量数据。</li>
                 <li>开发了核心模型 PDE 与 GreenFlow：PDE（实用设计评估器）：能够快速预测能耗表现和空间功能有效性，准确率超过 99%。GreenFlow 生成器：一种基于流（flow-based）的生成模型，利用 PDE 的反馈进行训练，实现了在现实约束下的可控布局生成，相比专业建筑师的设计效率提升了 87%。</li>
-              </ul>
-            </div>
-</div>
-
-          <div class="paper-box"><div class="paper-box-image"><div><div class="badge">AAAI 2027（已接收）</div>
-
-<a href="/images/UrbanZero_mainfig.png" class="image-popup" aria-label="查看原图：论文配图">
-<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201050%20584'%3E%3C/svg%3E" data-src="/images/UrbanZero_mainfig-1050.webp" data-srcset="/images/UrbanZero_mainfig-480.webp 480w, /images/UrbanZero_mainfig-960.webp 960w, /images/UrbanZero_mainfig-1050.webp 1050w" sizes="(max-width: 768px) 90vw, 400px" width="1050" height="584" data-observe-image="" style="aspect-ratio:1050 / 584;width:100%;height:auto;" alt="论文配图" loading="lazy" decoding="async" />
-<noscript><img src="/images/UrbanZero_mainfig-1050.webp" alt="论文配图" width="1050" height="584" style="aspect-ratio:1050 / 584;width:100%;height:auto;" loading="lazy" decoding="async" /></noscript>
-</a>
-</div></div>
-<div class="paper-box-text">
-              <p><strong>[AAAI27] Empowering a Self-Evolving LLM for Urban Land-Use Planning without Expert Supervision</strong></p>
-
-              <p>Chaoyang Shi*, <strong>Yuqin Dai</strong>*, Pengyu Zeng, Jun Yin, Ziyang Han, Yuchen Zhou, Shuai Lu, Yuxing Han</p>
-
-              <ul>
-                <li>将可执行城市规划定义为紧凑型 LLM 可从空间反馈中学习、无需专家标签的任务，并指出朴素自进化会受“直接生成城市级任务”和“直接求解全图”两类失败模式阻碍。</li>
-                <li>构建 UrbanBench：基于 OSM 的可执行基准，覆盖 53 个真实城市窗口和 8,834 个规划单元，通过 5 类可程序验证的空间目标实现标准化比较。</li>
-                <li>提出 UrbanZero 空间自进化框架：单一模型同时担任任务提出者与求解者，生成语义规划简报，编译为地块级任务并以 patch-wise planning 求解，再用程序验证器的结果反馈调节后续任务。</li>
-                <li>实验表明 UrbanZero 将规划能力内化到紧凑本地模型中，使基础规划器提升 25.9%，原始总分超过最强 API 参考模型，并验证 patch-wise solving 与 outcome-conditioned feedback 对城市级 LLM 规划有效。</li>
               </ul>
             </div>
 </div>
